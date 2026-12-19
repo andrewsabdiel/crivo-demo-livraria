@@ -1,0 +1,10 @@
+node_modules
+dist
+.wrangler
+.dev.vars*
+.cloudflare
+test-results
+playwright-report
+desktop.ini
+Thumbs.db
+.DS_Store
