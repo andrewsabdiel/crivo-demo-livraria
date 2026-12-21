@@ -15,9 +15,8 @@
     "db:local": "wrangler d1 migrations apply livraria --local"
   },
   "dependencies": {
-    "@fontsource-variable/cinzel": "^5.3.1",
-    "@fontsource-variable/cormorant-garamond": "^5.3.1",
-    "@fontsource-variable/eb-garamond": "^5.3.1",
+    "@fontsource/forum": "^5.3.1",
+    "@fontsource/spectral": "^5.3.1",
     "@hono/zod-validator": "^0.9.1",
     "gsap": "^3.15.1",
     "hono": "^5.0.3",
