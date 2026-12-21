@@ -1,0 +1,3825 @@
+{
+  "coletadoEm": "2026-12-21",
+  "fontes": [
+    "Wikidata (CC0)",
+    "Wikimedia Commons",
+    "Projeto Gutenberg (catálogo)",
+    "Open Library (CC0)"
+  ],
+  "livros": [
+    {
+      "id": "alice-no-pais-das-maravilhas",
+      "titulo": "Alice no País das Maravilhas",
+      "genero": "fantasia",
+      "anoLista": 1865,
+      "autores": [
+        {
+          "nome": "Lewis Carroll",
+          "nomeWikidata": "Lewis Carroll",
+          "wikidata": "Q38082",
+          "descricao": "British author and scholar (1832–1898)",
+          "nascimento": 1832,
+          "morte": 1898,
+          "naturalidade": "Daresbury",
+          "nacionalidade": [
+            "Reino Unido da Grã-Bretanha e Irlanda"
+          ],
+          "wikipedia": "Lewis Carroll",
+          "retrato": {
+            "arquivo": "LewisCarrollSelfPhoto.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/f/fb/LewisCarrollSelfPhoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Lewis Carroll",
+            "credito": "https://www.npg.org.uk/collections/search/portrait/mw01891/Lewis-Carroll?LinkID=mp01321&amp;role=sit&amp;displayNo=60&amp;rNo=2"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q92640",
+        "nomeWikidata": "Alice no País das Maravilhas",
+        "tituloOriginal": "Alice's Adventures in Wonderland",
+        "idiomaOriginal": [
+          "inglês britânico"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "conto de fadas",
+          "literary nonsense",
+          "ficção infantil",
+          "livro infantil"
+        ],
+        "ano": 1865,
+        "wikipediaPt": "Alice no País das Maravilhas",
+        "wikipediaEn": "Alice's Adventures in Wonderland",
+        "nota": 3.08
+      },
+      "gutenberg": [
+        {
+          "id": 11,
+          "titulo": "Alice's Adventures in Wonderland",
+          "idioma": "en",
+          "autores": "Carroll, Lewis, 1832-1898",
+          "pagina": "https://www.gutenberg.org/ebooks/11",
+          "texto": "https://www.gutenberg.org/ebooks/11.txt.utf-8"
+        },
+        {
+          "id": 19033,
+          "titulo": "Alice's Adventures in Wonderland",
+          "idioma": "en",
+          "autores": "Carroll, Lewis, 1832-1898; Robinson, Gordon [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/19033",
+          "texto": "https://www.gutenberg.org/ebooks/19033.txt.utf-8"
+        },
+        {
+          "id": 928,
+          "titulo": "Alice's Adventures in Wonderland HTML Edition",
+          "idioma": "en",
+          "autores": "Carroll, Lewis, 1832-1898",
+          "pagina": "https://www.gutenberg.org/ebooks/928",
+          "texto": "https://www.gutenberg.org/ebooks/928.txt.utf-8"
+        },
+        {
+          "id": 28885,
+          "titulo": "Alice's Adventures in Wonderland Illustrated by Arthur Rackham. With a Proem by Austin Dobson",
+          "idioma": "en",
+          "autores": "Carroll, Lewis, 1832-1898; Dobson, Austin, 1840-1921 [Contributor]; Rackham, Arthur, 1867-1939 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/28885",
+          "texto": "https://www.gutenberg.org/ebooks/28885.txt.utf-8"
+        },
+        {
+          "id": 19002,
+          "titulo": "Alice's Adventures Under Ground Being a facsimile of the original Ms. book afterwards developed into \"Alice's Adventures in Wonderland\"",
+          "idioma": "en",
+          "autores": "Carroll, Lewis, 1832-1898",
+          "pagina": "https://www.gutenberg.org/ebooks/19002",
+          "texto": "https://www.gutenberg.org/ebooks/19002.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL138052W",
+        "endereco": "https://openlibrary.org/works/OL138052W",
+        "titulo": "Alice's Adventures in Wonderland",
+        "primeiraEdicao": 1865,
+        "edicoes": 3564,
+        "paginasMediana": 134,
+        "assuntos": [
+          "Alice (fictitious character : carroll), fiction",
+          "British and irish fiction (fictional works by one author)",
+          "Fiction, fantasy, general",
+          "JUVENILE FICTION",
+          "Fantasy & Magic",
+          "Imagination & Play",
+          "adventure and adventurers, fiction",
+          "anthropomorphism",
+          "children's literature, english",
+          "children's stories, english"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "o-magico-de-oz",
+      "titulo": "O Mágico de Oz",
+      "genero": "fantasia",
+      "anoLista": 1900,
+      "autores": [
+        {
+          "nome": "L. Frank Baum",
+          "nomeWikidata": "L. Frank Baum",
+          "wikidata": "Q207544",
+          "descricao": "American author of children's books (1856–1919)",
+          "nascimento": 1856,
+          "morte": 1919,
+          "naturalidade": "Chittenango",
+          "nacionalidade": [
+            "Estados Unidos"
+          ],
+          "wikipedia": "L. Frank Baum",
+          "retrato": {
+            "arquivo": "L. Frank Baum (1911).jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:L._Frank_Baum_(1911).jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/L._Frank_Baum_%281911%29.jpg/960px-L._Frank_Baum_%281911%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "George Steckel",
+            "credito": "Los Angeles Times photographic archive, UCLA Library"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q130295",
+        "nomeWikidata": "The Wonderful Wizard of Oz",
+        "tituloOriginal": "The Wonderful Wizard of Oz",
+        "idiomaOriginal": [
+          "inglês americano"
+        ],
+        "paisDeOrigem": [
+          "Estados Unidos"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "children's story",
+          "fantasia"
+        ],
+        "ano": 1900,
+        "wikipediaPt": "The Wonderful Wizard of Oz",
+        "wikipediaEn": "The Wonderful Wizard of Oz",
+        "nota": 3.067
+      },
+      "gutenberg": [
+        {
+          "id": 55,
+          "titulo": "The Wonderful Wizard of Oz",
+          "idioma": "en",
+          "autores": "Baum, L. Frank (Lyman Frank), 1856-1919",
+          "pagina": "https://www.gutenberg.org/ebooks/55",
+          "texto": "https://www.gutenberg.org/ebooks/55.txt.utf-8"
+        },
+        {
+          "id": 43936,
+          "titulo": "The Wonderful Wizard of Oz",
+          "idioma": "en",
+          "autores": "Baum, L. Frank (Lyman Frank), 1856-1919; Denslow, W. W. (William Wallace), 1856-1915 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/43936",
+          "texto": "https://www.gutenberg.org/ebooks/43936.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL18417W",
+        "endereco": "https://openlibrary.org/works/OL18417W",
+        "titulo": "The Wonderful Wizard of Oz",
+        "primeiraEdicao": 1899,
+        "edicoes": 2052,
+        "paginasMediana": 159,
+        "assuntos": [
+          "Witches",
+          "Spanish language materials",
+          "Fiction",
+          "Wizards",
+          "Juvenile literature",
+          "Wizards in fiction",
+          "Children's stories, Russian",
+          "Specimens",
+          "Imaginary voyages in fiction",
+          "Classic Literature"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "peter-pan",
+      "titulo": "Peter Pan",
+      "genero": "fantasia",
+      "anoLista": 1911,
+      "autores": [
+        {
+          "nome": "J. M. Barrie",
+          "nomeWikidata": "James Matthew Barrie",
+          "wikidata": "Q81796",
+          "descricao": "escritor e dramaturgo britânico (1860–1937)",
+          "nascimento": 1860,
+          "morte": 1937,
+          "naturalidade": "Kirriemuir",
+          "nacionalidade": [
+            "Reino Unido",
+            "Reino Unido da Grã-Bretanha e Irlanda"
+          ],
+          "wikipedia": "J. M. Barrie",
+          "retrato": {
+            "arquivo": "James Matthew Barrie00.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:James_Matthew_Barrie00.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/9/9c/James_Matthew_Barrie00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Herbert Rose Barraud",
+            "credito": "National Portrait Gallery, London"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q3435337",
+        "nomeWikidata": "Peter and Wendy",
+        "tituloOriginal": "Peter Pan; or, the Boy Who Wouldn't Grow Up",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "fantasia"
+        ],
+        "ano": 1911,
+        "wikipediaPt": "Peter and Wendy",
+        "wikipediaEn": "Peter Pan (play and novel)",
+        "nota": 3.035
+      },
+      "gutenberg": [
+        {
+          "id": 16,
+          "titulo": "Peter Pan",
+          "idioma": "en",
+          "autores": "Barrie, J. M. (James Matthew), 1860-1937",
+          "pagina": "https://www.gutenberg.org/ebooks/16",
+          "texto": "https://www.gutenberg.org/ebooks/16.txt.utf-8"
+        },
+        {
+          "id": 26654,
+          "titulo": "Peter and Wendy",
+          "idioma": "en",
+          "autores": "Barrie, J. M. (James Matthew), 1860-1937; Bedford, F. D., 1864-1954 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/26654",
+          "texto": "https://www.gutenberg.org/ebooks/26654.txt.utf-8"
+        },
+        {
+          "id": 78131,
+          "titulo": "Peter Pan",
+          "idioma": "en",
+          "autores": "Barrie, J. M. (James Matthew), 1860-1937",
+          "pagina": "https://www.gutenberg.org/ebooks/78131",
+          "texto": "https://www.gutenberg.org/ebooks/78131.txt.utf-8"
+        },
+        {
+          "id": 1332,
+          "titulo": "Peter Pan in Kensington Gardens",
+          "idioma": "en",
+          "autores": "Barrie, J. M. (James Matthew), 1860-1937",
+          "pagina": "https://www.gutenberg.org/ebooks/1332",
+          "texto": "https://www.gutenberg.org/ebooks/1332.txt.utf-8"
+        },
+        {
+          "id": 26998,
+          "titulo": "Peter Pan in Kensington Gardens",
+          "idioma": "en",
+          "autores": "Barrie, J. M. (James Matthew), 1860-1937; Rackham, Arthur, 1867-1939 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/26998",
+          "texto": "https://www.gutenberg.org/ebooks/26998.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL29682893W",
+        "endereco": "https://openlibrary.org/works/OL29682893W",
+        "titulo": "Peter Pan (Peter and Wendy)",
+        "primeiraEdicao": 2017,
+        "edicoes": 12,
+        "assuntos": []
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "a-princesa-e-o-goblin",
+      "titulo": "A Princesa e o Goblin",
+      "genero": "fantasia",
+      "anoLista": 1872,
+      "autores": [
+        {
+          "nome": "George MacDonald",
+          "nomeWikidata": "George MacDonald",
+          "wikidata": "Q368519",
+          "descricao": "Scottish writer and Christian minister (1824–1905)",
+          "nascimento": 1824,
+          "morte": 1905,
+          "naturalidade": "Huntly",
+          "nacionalidade": [
+            "Reino Unido da Grã-Bretanha e Irlanda"
+          ],
+          "wikipedia": "George MacDonald",
+          "retrato": {
+            "arquivo": "Portrait of George MacDonald.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_George_MacDonald.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Portrait_of_George_MacDonald.jpg/960px-Portrait_of_George_MacDonald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author",
+            "credito": "The International library of famous literature: https://archive.org/stream/internationallib19lang#page/8844/mode/2up"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q466505",
+        "nomeWikidata": "A Princesa e o Goblin",
+        "tituloOriginal": "The Princess and the Goblin",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "fantasia",
+          "ficção infantil"
+        ],
+        "ano": 1872,
+        "wikipediaPt": "A Princesa e o Goblin",
+        "wikipediaEn": "The Princess and the Goblin",
+        "nota": 3.018
+      },
+      "gutenberg": [
+        {
+          "id": 708,
+          "titulo": "The Princess and the Goblin",
+          "idioma": "en",
+          "autores": "MacDonald, George, 1824-1905",
+          "pagina": "https://www.gutenberg.org/ebooks/708",
+          "texto": "https://www.gutenberg.org/ebooks/708.txt.utf-8"
+        },
+        {
+          "id": 34339,
+          "titulo": "The Princess and the Goblin",
+          "idioma": "en",
+          "autores": "MacDonald, George, 1824-1905; Smith, Jessie Willcox, 1863-1935 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/34339",
+          "texto": "https://www.gutenberg.org/ebooks/34339.txt.utf-8"
+        },
+        {
+          "id": 709,
+          "titulo": "The Princess and Curdie",
+          "idioma": "en",
+          "autores": "MacDonald, George, 1824-1905",
+          "pagina": "https://www.gutenberg.org/ebooks/709",
+          "texto": "https://www.gutenberg.org/ebooks/709.txt.utf-8"
+        },
+        {
+          "id": 36612,
+          "titulo": "The Princess and Curdie",
+          "idioma": "en",
+          "autores": "MacDonald, George, 1824-1905",
+          "pagina": "https://www.gutenberg.org/ebooks/36612",
+          "texto": "https://www.gutenberg.org/ebooks/36612.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL15449W",
+        "endereco": "https://openlibrary.org/works/OL15449W",
+        "titulo": "The Princess and the Goblin",
+        "primeiraEdicao": 1872,
+        "edicoes": 750,
+        "paginasMediana": 185,
+        "assuntos": [
+          "Classic Literature",
+          "Fantasy",
+          "Fiction",
+          "Juvenile Fiction",
+          "Fairy tales",
+          "Children's fiction",
+          "Child and youth fiction",
+          "Classic fiction",
+          "Fairy tales, folk tales, fables, magical tales & traditional stories",
+          "Science Fiction, Fantasy, & Magic"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "o-vento-nos-salgueiros",
+      "titulo": "O Vento nos Salgueiros",
+      "genero": "fantasia",
+      "anoLista": 1908,
+      "autores": [
+        {
+          "nome": "Kenneth Grahame",
+          "nomeWikidata": "Kenneth Grahame",
+          "wikidata": "Q314897",
+          "descricao": "British novelist",
+          "nascimento": 1859,
+          "morte": 1932,
+          "naturalidade": "Edimburgo",
+          "nacionalidade": [
+            "Reino Unido"
+          ],
+          "wikipedia": "Kenneth Grahame",
+          "retrato": {
+            "arquivo": "KennethGrahame.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:KennethGrahame.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/f/fb/KennethGrahame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author",
+            "credito": "https://www.born-today.com/Today/pix/grahame_kenneth.jpg"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q936276",
+        "nomeWikidata": "O Vento nos Salgueiros",
+        "tituloOriginal": "The Wind in the Willows",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "ficção infantil"
+        ],
+        "ano": 1908,
+        "wikipediaPt": "O Vento nos Salgueiros",
+        "wikipediaEn": "The Wind in the Willows",
+        "nota": 3.045
+      },
+      "gutenberg": [
+        {
+          "id": 289,
+          "titulo": "The Wind in the Willows",
+          "idioma": "en",
+          "autores": "Grahame, Kenneth, 1859-1932",
+          "pagina": "https://www.gutenberg.org/ebooks/289",
+          "texto": "https://www.gutenberg.org/ebooks/289.txt.utf-8"
+        },
+        {
+          "id": 27805,
+          "titulo": "The Wind in the Willows",
+          "idioma": "en",
+          "autores": "Grahame, Kenneth, 1859-1932; Bransom, Paul, 1885-1979 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/27805",
+          "texto": "https://www.gutenberg.org/ebooks/27805.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL28570037W",
+        "endereco": "https://openlibrary.org/works/OL28570037W",
+        "titulo": "The Wind in the Willows",
+        "primeiraEdicao": 1908,
+        "edicoes": 1346,
+        "paginasMediana": 192,
+        "assuntos": [
+          "Children's fiction",
+          "Animals, fiction",
+          "Friendship, fiction",
+          "England, fiction",
+          "Fiction",
+          "Animals",
+          "Friendship",
+          "Juvenile fiction",
+          "Toy and movable books",
+          "Country life"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "macunaima",
+      "titulo": "Macunaíma",
+      "genero": "fantasia",
+      "anoLista": 1928,
+      "autores": [
+        {
+          "nome": "Mário de Andrade",
+          "nomeWikidata": "Mário de Andrade",
+          "wikidata": "Q203623",
+          "descricao": "escritor, poeta, musicólogo e ensaísta brasileiro (1893–1945)",
+          "nascimento": 1893,
+          "morte": 1945,
+          "naturalidade": "São Paulo",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "Mário de Andrade",
+          "retrato": {
+            "arquivo": "Mario de andrade 1928b.png",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Mario_de_andrade_1928b.png",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mario_de_andrade_1928b.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Mario_de_andrade_1928.png: Michelle Rizzo (1869-1929) derivative work: Materialscientist (talk)",
+            "credito": "Mario_de_andrade_1928.png"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q1339270",
+        "nomeWikidata": "Macunaíma",
+        "tituloOriginal": "Macunaíma",
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Brasil"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "realismo mágico",
+          "fantasia"
+        ],
+        "ano": 1928,
+        "wikipediaPt": "Macunaíma",
+        "wikipediaEn": "Macunaíma (novel)",
+        "nota": 3.01
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL1004273W",
+        "endereco": "https://openlibrary.org/works/OL1004273W",
+        "titulo": "Macunaíma",
+        "primeiraEdicao": 1928,
+        "edicoes": 21,
+        "paginasMediana": 231,
+        "assuntos": [
+          "Fiction",
+          "Brazil, fiction",
+          "Continental european fiction (fictional works by one author)"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "a-busca-onirica-por-kadath",
+      "titulo": "A Busca Onírica por Kadath",
+      "genero": "fantasia",
+      "anoLista": 1943,
+      "autores": [
+        {
+          "nome": "H. P. Lovecraft",
+          "nomeWikidata": "H. P. Lovecraft",
+          "wikidata": "Q169566",
+          "descricao": "escritor americano (1890–1937)",
+          "nascimento": 1890,
+          "morte": 1937,
+          "naturalidade": "Providence",
+          "nacionalidade": [
+            "Estados Unidos"
+          ],
+          "wikipedia": "H. P. Lovecraft",
+          "retrato": {
+            "arquivo": "Howard Phillips Lovecraft.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Howard_Phillips_Lovecraft.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/9/95/Howard_Phillips_Lovecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author",
+            "credito": "here"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q2317161",
+        "nomeWikidata": "The Dream-Quest of Unknown Kadath",
+        "tituloOriginal": "The Dream-Quest of Unknown Kadath",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Estados Unidos"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "ficção de terror",
+          "fantasia"
+        ],
+        "ano": 1943,
+        "wikipediaPt": null,
+        "wikipediaEn": "The Dream-Quest of Unknown Kadath",
+        "nota": 3.017
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL152274W",
+        "endereco": "https://openlibrary.org/works/OL152274W",
+        "titulo": "The dream-quest of unknown Kadath",
+        "primeiraEdicao": 1955,
+        "edicoes": 7,
+        "paginasMediana": 241,
+        "assuntos": [
+          "Horror tales",
+          "American Horror tales",
+          "American Ghost stories",
+          "Paranormal fiction",
+          "American Fantasy fiction",
+          "Arkham House"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "dom-casmurro",
+      "titulo": "Dom Casmurro",
+      "genero": "classicos",
+      "anoLista": 1899,
+      "autores": [
+        {
+          "nome": "Machado de Assis",
+          "nomeWikidata": "Machado de Assis",
+          "wikidata": "Q311145",
+          "descricao": "escritor brasileiro (1839–1908)",
+          "nascimento": 1839,
+          "morte": 1908,
+          "naturalidade": "Rio de Janeiro",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "Machado de Assis",
+          "retrato": {
+            "arquivo": "Machado de Assis aos 57 anos.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Machado_de_Assis_aos_57_anos.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Machado_de_Assis_aos_57_anos.jpg/960px-Machado_de_Assis_aos_57_anos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author",
+            "credito": "Fundação Biblioteca Nacional"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q1236531",
+        "nomeWikidata": "Dom Casmurro",
+        "tituloOriginal": "Dom Casmurro",
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Brasil"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1899,
+        "wikipediaPt": "Dom Casmurro",
+        "wikipediaEn": "Dom Casmurro",
+        "nota": 3.016
+      },
+      "gutenberg": [
+        {
+          "id": 55752,
+          "titulo": "Dom Casmurro",
+          "idioma": "pt",
+          "autores": "Machado de Assis, 1839-1908",
+          "pagina": "https://www.gutenberg.org/ebooks/55752",
+          "texto": "https://www.gutenberg.org/ebooks/55752.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL1003040W",
+        "endereco": "https://openlibrary.org/works/OL1003040W",
+        "titulo": "Dom Casmurro",
+        "primeiraEdicao": 1899,
+        "edicoes": 116,
+        "paginasMediana": 269,
+        "assuntos": [
+          "Religious",
+          "Fiction",
+          "Reminiscing in old age",
+          "Adultery",
+          "Authorship",
+          "Catholics",
+          "Catholic Church",
+          "Latin American literature",
+          "History and criticism",
+          "General"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": []
+    },
+    {
+      "id": "memorias-postumas-de-bras-cubas",
+      "titulo": "Memórias Póstumas de Brás Cubas",
+      "genero": "classicos",
+      "anoLista": 1881,
+      "autores": [
+        {
+          "nome": "Machado de Assis",
+          "nomeWikidata": "Machado de Assis",
+          "wikidata": "Q311145",
+          "descricao": "escritor brasileiro (1839–1908)",
+          "nascimento": 1839,
+          "morte": 1908,
+          "naturalidade": "Rio de Janeiro",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "Machado de Assis",
+          "retrato": {
+            "arquivo": "Machado de Assis aos 57 anos.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Machado_de_Assis_aos_57_anos.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Machado_de_Assis_aos_57_anos.jpg/960px-Machado_de_Assis_aos_57_anos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author",
+            "credito": "Fundação Biblioteca Nacional"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q1464493",
+        "nomeWikidata": "Memórias Póstumas de Brás Cubas",
+        "tituloOriginal": "Memorias Posthumas de Braz Cubas",
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Brasil"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1881,
+        "wikipediaPt": "Memórias Póstumas de Brás Cubas",
+        "wikipediaEn": "The Posthumous Memoirs of Brás Cubas",
+        "nota": 3.014
+      },
+      "gutenberg": [
+        {
+          "id": 54829,
+          "titulo": "Memorias Posthumas de Braz Cubas",
+          "idioma": "pt",
+          "autores": "Machado de Assis, 1839-1908",
+          "pagina": "https://www.gutenberg.org/ebooks/54829",
+          "texto": "https://www.gutenberg.org/ebooks/54829.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL1003017W",
+        "endereco": "https://openlibrary.org/works/OL1003017W",
+        "titulo": "Memórias póstumas de Brás Cubas",
+        "primeiraEdicao": 1881,
+        "edicoes": 149,
+        "paginasMediana": 242,
+        "assuntos": [
+          "Romance brasileiro",
+          "Continental european fiction (fictional works by one author)",
+          "Social life and customs",
+          "Dead",
+          "Fiction",
+          "Romance literature",
+          "Fiction, general",
+          "Autobiography",
+          "Ghost stories",
+          "Aristocracy (Social class)"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": []
+    },
+    {
+      "id": "os-maias",
+      "titulo": "Os Maias",
+      "genero": "classicos",
+      "anoLista": 1888,
+      "autores": [
+        {
+          "nome": "Eça de Queirós",
+          "nomeWikidata": "Eça de Queirós",
+          "wikidata": "Q316327",
+          "descricao": "escritor e diplomata português (1845–1900)",
+          "nascimento": 1845,
+          "morte": 1900,
+          "naturalidade": "Póvoa de Varzim",
+          "nacionalidade": [
+            "Reino de Portugal"
+          ],
+          "wikipedia": "Eça de Queiroz",
+          "retrato": {
+            "arquivo": "Eça de Queirós c. 1882.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:E%C3%A7a_de_Queir%C3%B3s_c._1882.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/d/d9/E%C3%A7a_de_Queir%C3%B3s_c._1882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Photographia Contemporanea In O Contemporâneo, nº 108, Lisboa [1882], p. [1]",
+            "credito": "Biblioteca Nacional de Portugal [1]"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q3057582",
+        "nomeWikidata": "Os Maias",
+        "tituloOriginal": "Os Maias",
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Portugal"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "saga familiar"
+        ],
+        "ano": 1888,
+        "wikipediaPt": "Os Maias",
+        "wikipediaEn": "Os Maias",
+        "nota": 3.011
+      },
+      "gutenberg": [
+        {
+          "id": 40409,
+          "titulo": "Os Maias: episodios da vida romantica",
+          "idioma": "pt",
+          "autores": "Queirós, Eça de, 1845-1900",
+          "pagina": "https://www.gutenberg.org/ebooks/40409",
+          "texto": "https://www.gutenberg.org/ebooks/40409.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL846513W",
+        "endereco": "https://openlibrary.org/works/OL846513W",
+        "titulo": "Os Maias",
+        "primeiraEdicao": 1900,
+        "edicoes": 70,
+        "paginasMediana": 634,
+        "assuntos": [
+          "Fiction",
+          "Portuguese fiction",
+          "Landowners",
+          "Fiction, general",
+          "Lisbon (portugal), fiction",
+          "Alcoholic beverages",
+          "Family",
+          "Gastronomy",
+          "Knowledge",
+          "Quotations"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": []
+    },
+    {
+      "id": "o-cortico",
+      "titulo": "O Cortiço",
+      "genero": "classicos",
+      "anoLista": 1890,
+      "autores": [
+        {
+          "nome": "Aluísio Azevedo",
+          "nomeWikidata": "Aluísio Azevedo",
+          "wikidata": "Q2840554",
+          "descricao": "diplomata e escritor brasileiro",
+          "nascimento": 1857,
+          "morte": 1913,
+          "naturalidade": "São Luís",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "Aluísio Azevedo",
+          "retrato": {
+            "arquivo": "Aluisio Azevedo.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Aluisio_Azevedo.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Aluisio_Azevedo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author",
+            "credito": "VERÍSSIMO, José. História da Literatura."
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q3285425",
+        "nomeWikidata": "O Cortiço",
+        "tituloOriginal": "O Cortiço",
+        "idiomaOriginal": [
+          "português brasileiro",
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Brasil"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "naturalismo"
+        ],
+        "ano": 1890,
+        "wikipediaPt": "O Cortiço",
+        "wikipediaEn": "O Cortiço",
+        "nota": 3.01
+      },
+      "gutenberg": [
+        {
+          "id": 69187,
+          "titulo": "O Cortiço",
+          "idioma": "pt",
+          "autores": "Azevedo, Aluísio, 1857-1913",
+          "pagina": "https://www.gutenberg.org/ebooks/69187",
+          "texto": "https://www.gutenberg.org/ebooks/69187.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL7058886W",
+        "endereco": "https://openlibrary.org/works/OL7058886W",
+        "titulo": "O Cortiço",
+        "primeiraEdicao": 1925,
+        "edicoes": 32,
+        "paginasMediana": 254,
+        "assuntos": [
+          "Fiction",
+          "Landlords",
+          "Social life and customs",
+          "Man-woman relationships",
+          "Slums",
+          "Immigrants"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": []
+    },
+    {
+      "id": "triste-fim-de-policarpo-quaresma",
+      "titulo": "Triste Fim de Policarpo Quaresma",
+      "genero": "classicos",
+      "anoLista": 1915,
+      "autores": [
+        {
+          "nome": "Lima Barreto",
+          "nomeWikidata": "Lima Barreto",
+          "wikidata": "Q383442",
+          "descricao": "escritor e jornalista brasileiro (1881–1922)",
+          "nascimento": 1881,
+          "morte": 1922,
+          "naturalidade": "Rio de Janeiro",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "Lima Barreto (escritor)",
+          "retrato": {
+            "arquivo": "Limabarreto.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Limabarreto.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Limabarreto.jpg/960px-Limabarreto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "CC BY-SA 3.0",
+            "autoria": "Andrevruas",
+            "credito": "Own work"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q7844169",
+        "nomeWikidata": "Triste Fim de Policarpo Quaresma",
+        "tituloOriginal": null,
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1915,
+        "wikipediaPt": "Triste Fim de Policarpo Quaresma",
+        "wikipediaEn": "Triste Fim de Policarpo Quaresma",
+        "nota": 3.003
+      },
+      "gutenberg": [
+        {
+          "id": 67535,
+          "titulo": "Triste Fim de Polycarpo Quaresma",
+          "idioma": "pt",
+          "autores": "Barreto, Lima, 1881-1922",
+          "pagina": "https://www.gutenberg.org/ebooks/67535",
+          "texto": "https://www.gutenberg.org/ebooks/67535.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL2306387W",
+        "endereco": "https://openlibrary.org/works/OL2306387W",
+        "titulo": "Triste fim de Policarpo Quaresma",
+        "primeiraEdicao": 1965,
+        "edicoes": 7,
+        "paginasMediana": 248,
+        "assuntos": []
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": []
+    },
+    {
+      "id": "crime-e-castigo",
+      "titulo": "Crime e Castigo",
+      "genero": "classicos",
+      "anoLista": 1866,
+      "autores": [
+        {
+          "nome": "Fiódor Dostoiévski",
+          "nomeWikidata": "Fiódor Dostoiévski",
+          "wikidata": "Q991",
+          "descricao": "escritor russo",
+          "nascimento": 1821,
+          "morte": 1881,
+          "naturalidade": "Mariinsky Hospital for the Poor",
+          "nacionalidade": [
+            "Império Russo"
+          ],
+          "wikipedia": "Fiódor Dostoiévski",
+          "retrato": {
+            "arquivo": "Vasily Perov - Портрет Ф.М.Достоевского - Google Art Project.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg/960px-Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Vasily Perov",
+            "credito": "Google Arts &amp; Culture — kgHBFHS7SpcayQ"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q165318",
+        "nomeWikidata": "Crime e Castigo",
+        "tituloOriginal": "Преступленіе и наказаніе",
+        "idiomaOriginal": [
+          "russo"
+        ],
+        "paisDeOrigem": [
+          "Império Russo"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "ficção filosófica",
+          "série",
+          "Ficção policial",
+          "psychological fiction"
+        ],
+        "ano": 1866,
+        "wikipediaPt": "Crime e Castigo",
+        "wikipediaEn": "Crime and Punishment",
+        "nota": 3.08
+      },
+      "gutenberg": [
+        {
+          "id": 2554,
+          "titulo": "Crime and Punishment",
+          "idioma": "en",
+          "autores": "Dostoyevsky, Fyodor, 1821-1881; Garnett, Constance, 1861-1946 [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/2554",
+          "texto": "https://www.gutenberg.org/ebooks/2554.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL45018229W",
+        "endereco": "https://openlibrary.org/works/OL45018229W",
+        "titulo": "Crime and Punishment",
+        "primeiraEdicao": 1917,
+        "edicoes": 24,
+        "paginasMediana": 581,
+        "assuntos": []
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "madame-bovary",
+      "titulo": "Madame Bovary",
+      "genero": "classicos",
+      "anoLista": 1857,
+      "autores": [
+        {
+          "nome": "Gustave Flaubert",
+          "nomeWikidata": "Gustave Flaubert",
+          "wikidata": "Q43444",
+          "descricao": "escritor francês",
+          "nascimento": 1821,
+          "morte": 1880,
+          "naturalidade": "Ruão",
+          "nacionalidade": [
+            "França"
+          ],
+          "wikipedia": "Gustave Flaubert",
+          "retrato": {
+            "arquivo": "Gustave Flaubert.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Gustave_Flaubert.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Gustave_Flaubert.jpg/960px-Gustave_Flaubert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Nadar",
+            "credito": "This file comes from Gallica Digital Library and is available under the digital ID btv1b100502719/f1"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q193417",
+        "nomeWikidata": "Madame Bovary",
+        "tituloOriginal": "Madame Bovary",
+        "idiomaOriginal": [
+          "francês"
+        ],
+        "paisDeOrigem": [
+          "França"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "realist novel"
+        ],
+        "ano": 1857,
+        "wikipediaPt": "Madame Bovary",
+        "wikipediaEn": "Madame Bovary",
+        "nota": 3.074
+      },
+      "gutenberg": [
+        {
+          "id": 2413,
+          "titulo": "Madame Bovary",
+          "idioma": "en",
+          "autores": "Flaubert, Gustave, 1821-1880; Aveling, Eleanor Marx, 1855-1898 [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/2413",
+          "texto": "https://www.gutenberg.org/ebooks/2413.txt.utf-8"
+        },
+        {
+          "id": 14155,
+          "titulo": "Madame Bovary",
+          "idioma": "fr",
+          "autores": "Flaubert, Gustave, 1821-1880",
+          "pagina": "https://www.gutenberg.org/ebooks/14155",
+          "texto": "https://www.gutenberg.org/ebooks/14155.txt.utf-8"
+        },
+        {
+          "id": 27575,
+          "titulo": "Madame Bovary: A Tale of Provincial Life, Vol. 1 (of 2)",
+          "idioma": "en",
+          "autores": "Flaubert, Gustave, 1821-1880",
+          "pagina": "https://www.gutenberg.org/ebooks/27575",
+          "texto": "https://www.gutenberg.org/ebooks/27575.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL893707W",
+        "endereco": "https://openlibrary.org/works/OL893707W",
+        "titulo": "Madame Bovary",
+        "primeiraEdicao": 1856,
+        "edicoes": 1558,
+        "paginasMediana": 351,
+        "assuntos": [
+          "French literature",
+          "Fiction",
+          "Manners and customs, fiction",
+          "Adultery",
+          "Middle class",
+          "Physicians' spouses",
+          "Suicide victims",
+          "Married women",
+          "Social life and customs",
+          "French fiction"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "o-cao-dos-baskerville",
+      "titulo": "O Cão dos Baskerville",
+      "genero": "misterio",
+      "anoLista": 1902,
+      "autores": [
+        {
+          "nome": "Arthur Conan Doyle",
+          "nomeWikidata": "Arthur Conan Doyle",
+          "wikidata": "Q35610",
+          "descricao": "escritor e médico escocês (1859–1930)",
+          "nascimento": 1859,
+          "morte": 1930,
+          "naturalidade": "Edimburgo",
+          "nacionalidade": [
+            "Reino Unido da Grã-Bretanha e Irlanda",
+            "Reino Unido"
+          ],
+          "wikipedia": "Arthur Conan Doyle",
+          "retrato": {
+            "arquivo": "Arthur Conan Doyle by Walter Benington, 1914.png",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Arthur_Conan_Doyle_by_Walter_Benington%2C_1914.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Walter Benington",
+            "credito": "RR Auction"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q45192",
+        "nomeWikidata": "O Cão dos Baskervilles",
+        "tituloOriginal": "The Hound of the Baskervilles",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "Ficção policial",
+          "mistério",
+          "ficção investigativa"
+        ],
+        "ano": 1902,
+        "wikipediaPt": "O Cão dos Baskervilles",
+        "wikipediaEn": "The Hound of the Baskervilles",
+        "nota": 3.063
+      },
+      "gutenberg": [
+        {
+          "id": 2852,
+          "titulo": "The Hound of the Baskervilles",
+          "idioma": "en",
+          "autores": "Doyle, Arthur Conan, 1859-1930",
+          "pagina": "https://www.gutenberg.org/ebooks/2852",
+          "texto": "https://www.gutenberg.org/ebooks/2852.txt.utf-8"
+        },
+        {
+          "id": 3070,
+          "titulo": "The Hound of the Baskervilles",
+          "idioma": "en",
+          "autores": "Doyle, Arthur Conan, 1859-1930",
+          "pagina": "https://www.gutenberg.org/ebooks/3070",
+          "texto": "https://www.gutenberg.org/ebooks/3070.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL262454W",
+        "endereco": "https://openlibrary.org/works/OL262454W",
+        "titulo": "The Hound of the Baskervilles",
+        "primeiraEdicao": 1900,
+        "edicoes": 1317,
+        "paginasMediana": 208,
+        "assuntos": [
+          "crime novel",
+          "English Civil War",
+          "mires",
+          "tors",
+          "tombs",
+          "Dogs",
+          "England, fiction",
+          "Watson, john h. (fictitious character), fiction",
+          "British and irish fiction (fictional works by one author)",
+          "Fiction, mystery & detective, traditional"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "os-crimes-da-rua-morgue",
+      "titulo": "Os Crimes da Rua Morgue",
+      "genero": "misterio",
+      "anoLista": 1841,
+      "autores": [
+        {
+          "nome": "Edgar Allan Poe",
+          "nomeWikidata": "Edgar Allan Poe",
+          "wikidata": "Q16867",
+          "descricao": "escritor, poeta e crítico norte-americano",
+          "nascimento": 1809,
+          "morte": 1849,
+          "naturalidade": "Boston",
+          "nacionalidade": [
+            "Estados Unidos"
+          ],
+          "wikipedia": "Edgar Allan Poe",
+          "retrato": {
+            "arquivo": "Edgar Allan Poe, circa 1849, restored, squared off.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg/960px-Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author; Restored by Yann Forget and Adam Cuerden",
+            "credito": "Derived from File:Edgar Allan Poe, circa 1849, restored.jpg; originally from http://www.getty.edu/art/gettyguide/artObjectDetails?artobj=39406"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q459667",
+        "nomeWikidata": "Os Assassinatos da Rua Morgue",
+        "tituloOriginal": "The Murders in the Rue Morgue",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Estados Unidos"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "ficção investigativa",
+          "locked room mystery"
+        ],
+        "ano": 1841,
+        "wikipediaPt": "Os Assassinatos da Rua Morgue",
+        "wikipediaEn": "The Murders in the Rue Morgue",
+        "nota": 3.043
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL41072W",
+        "endereco": "https://openlibrary.org/works/OL41072W",
+        "titulo": "The Murders in the Rue Morgue",
+        "primeiraEdicao": 1841,
+        "edicoes": 532,
+        "paginasMediana": 42,
+        "assuntos": [
+          "Murder",
+          "Fiction",
+          "American Detective and mystery stories",
+          "C. Auguste Dupin (Fictitious character)",
+          "Fiction, mystery & detective, general",
+          "Dupin, auguste (fictitious character), fiction",
+          "Libros de lectura",
+          "Ingle s",
+          "France, fiction",
+          "Paris (france), fiction"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "a-pedra-da-lua",
+      "titulo": "A Pedra da Lua",
+      "genero": "misterio",
+      "anoLista": 1868,
+      "autores": [
+        {
+          "nome": "Wilkie Collins",
+          "nomeWikidata": "Wilkie Collins",
+          "wikidata": "Q210740",
+          "descricao": "British writer (1824–1889)",
+          "nascimento": 1824,
+          "morte": 1889,
+          "naturalidade": "Londres",
+          "nacionalidade": [
+            "Reino Unido da Grã-Bretanha e Irlanda"
+          ],
+          "wikipedia": "Wilkie Collins",
+          "retrato": {
+            "arquivo": "(William) Wilkie Collins by Rudolph Lehmann.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:(William)_Wilkie_Collins_by_Rudolph_Lehmann.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%28William%29_Wilkie_Collins_by_Rudolph_Lehmann.jpg/960px-%28William%29_Wilkie_Collins_by_Rudolph_Lehmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Rudolf Lehmann",
+            "credito": "one or more third parties have made copyright claims against Wikimedia Commons in relation to the work from which this is sourced or a purely mechanical reproduction thereof. This may be due to recognition of the \"sweat of the brow\" doctrine, allowing works to be eligible for protection through skill and labour, and not purely by originality as is the case in the United States (where this website is hosted). These claims may or may not be valid in all jurisdictions. As such, use of this image in the jurisdiction of the claimant or other countries may be regarded as copyright infringement. Please see Commons:When to use the PD-Art tag for more information."
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q2362563",
+        "nomeWikidata": "The Moonstone",
+        "tituloOriginal": "The Moonstone",
+        "idiomaOriginal": [
+          "inglês britânico"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "romance epistolar",
+          "fantasia",
+          "Ficção policial"
+        ],
+        "ano": 1868,
+        "wikipediaPt": null,
+        "wikipediaEn": "The Moonstone",
+        "nota": 3.03
+      },
+      "gutenberg": [
+        {
+          "id": 155,
+          "titulo": "The Moonstone",
+          "idioma": "en",
+          "autores": "Collins, Wilkie, 1824-1889",
+          "pagina": "https://www.gutenberg.org/ebooks/155",
+          "texto": "https://www.gutenberg.org/ebooks/155.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL176092W",
+        "endereco": "https://openlibrary.org/works/OL176092W",
+        "titulo": "The Moonstone",
+        "primeiraEdicao": 1800,
+        "edicoes": 1015,
+        "paginasMediana": 446,
+        "assuntos": [
+          "Fiction",
+          "Jewelry theft",
+          "East Indians",
+          "Police",
+          "Drama",
+          "History",
+          "Detective and mystery stories",
+          "Readers",
+          "English fiction",
+          "Country homes"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "o-misterio-do-quarto-amarelo",
+      "titulo": "O Mistério do Quarto Amarelo",
+      "genero": "misterio",
+      "anoLista": 1907,
+      "autores": [
+        {
+          "nome": "Gaston Leroux",
+          "nomeWikidata": "Gaston Leroux",
+          "wikidata": "Q298827",
+          "descricao": "escritor francês",
+          "nascimento": 1868,
+          "morte": 1927,
+          "naturalidade": "rue du Faubourg-Saint-Martin",
+          "nacionalidade": [
+            "França"
+          ],
+          "wikipedia": "Gaston Leroux",
+          "retrato": {
+            "arquivo": "G. LEROUX.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:G._LEROUX.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/8/8a/G._LEROUX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Unidentified photographer",
+            "credito": "www.fnac.com"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q2563691",
+        "nomeWikidata": "The Mystery of the Yellow Room",
+        "tituloOriginal": "Le mystère de la chambre jaune",
+        "idiomaOriginal": [
+          "francês"
+        ],
+        "paisDeOrigem": [
+          "França"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "locked room mystery",
+          "Ficção policial",
+          "mistério",
+          "ficção investigativa"
+        ],
+        "ano": 1907,
+        "wikipediaPt": null,
+        "wikipediaEn": "The Mystery of the Yellow Room",
+        "nota": 3.016
+      },
+      "gutenberg": [
+        {
+          "id": 1685,
+          "titulo": "The Mystery of the Yellow Room",
+          "idioma": "en",
+          "autores": "Leroux, Gaston, 1868-1927; Simont [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/1685",
+          "texto": "https://www.gutenberg.org/ebooks/1685.txt.utf-8"
+        },
+        {
+          "id": 13765,
+          "titulo": "Le mystère de la chambre jaune",
+          "idioma": "fr",
+          "autores": "Leroux, Gaston, 1868-1927",
+          "pagina": "https://www.gutenberg.org/ebooks/13765",
+          "texto": "https://www.gutenberg.org/ebooks/13765.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL1833873W",
+        "endereco": "https://openlibrary.org/works/OL1833873W",
+        "titulo": "Le Mystère de la Chambre Jaune",
+        "primeiraEdicao": 1908,
+        "edicoes": 161,
+        "paginasMediana": 249,
+        "assuntos": [
+          "Policier",
+          "Rouletabille",
+          "Fiction",
+          "Fiction, mystery & detective, general",
+          "Large type books",
+          "Fiction, thrillers, suspense",
+          "Romance literature",
+          "Fiction, mystery & detective, collections & anthologies",
+          "Journalists, fiction",
+          "Classic Literature"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "arsene-lupin-ladrao-de-casaca",
+      "titulo": "Arsène Lupin, Ladrão de Casaca",
+      "genero": "misterio",
+      "anoLista": 1907,
+      "autores": [
+        {
+          "nome": "Maurice Leblanc",
+          "nomeWikidata": "Maurice Leblanc",
+          "wikidata": "Q314993",
+          "descricao": "escritor francês",
+          "nascimento": 1864,
+          "morte": 1941,
+          "naturalidade": "Ruão",
+          "nacionalidade": [
+            "França"
+          ],
+          "wikipedia": "Maurice Leblanc",
+          "retrato": {
+            "arquivo": "Maurice Leblanc âgé.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Maurice_Leblanc_%C3%A2g%C3%A9.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Maurice_Leblanc_%C3%A2g%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author (Service international photographique / SIPHO S.A.)",
+            "credito": "[1]"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q82442",
+        "nomeWikidata": "Ladrão de Casaca",
+        "tituloOriginal": "Arsène Lupin, gentleman-cambrioleur",
+        "idiomaOriginal": [
+          "Latino"
+        ],
+        "paisDeOrigem": [
+          "França"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "ficção investigativa"
+        ],
+        "ano": 1907,
+        "wikipediaPt": "Ladrão de Casaca",
+        "wikipediaEn": "Arsène Lupin, Gentleman Burglar",
+        "nota": 3.016
+      },
+      "gutenberg": [
+        {
+          "id": 6133,
+          "titulo": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
+          "idioma": "en",
+          "autores": "Leblanc, Maurice, 1864-1941",
+          "pagina": "https://www.gutenberg.org/ebooks/6133",
+          "texto": "https://www.gutenberg.org/ebooks/6133.txt.utf-8"
+        },
+        {
+          "id": 32854,
+          "titulo": "Arsène Lupin, gentleman-cambrioleur",
+          "idioma": "fr",
+          "autores": "Leblanc, Maurice, 1864-1941; Claretie, Jules, 1840-1913 [Commentator]",
+          "pagina": "https://www.gutenberg.org/ebooks/32854",
+          "texto": "https://www.gutenberg.org/ebooks/32854.txt.utf-8"
+        },
+        {
+          "id": 4014,
+          "titulo": "Arsène Lupin",
+          "idioma": "en",
+          "autores": "Leblanc, Maurice, 1864-1941; Jepson, Edgar, 1863-1938 [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/4014",
+          "texto": "https://www.gutenberg.org/ebooks/4014.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL1064277W",
+        "endereco": "https://openlibrary.org/works/OL1064277W",
+        "titulo": "Arsène Lupin, gentleman-cambrioleur",
+        "primeiraEdicao": 1907,
+        "edicoes": 215,
+        "paginasMediana": 211,
+        "assuntos": [
+          "French Detective and mystery stories",
+          "Parodies, imitations",
+          "Romance Frances",
+          "Fiction",
+          "Arséne Lupin (Fictitious character)",
+          "Adventure stories, French",
+          "Translations into English",
+          "Burglars",
+          "Adventures",
+          "Arsène Lupin (Fictitious character)"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "a-inocencia-do-padre-brown",
+      "titulo": "A Inocência do Padre Brown",
+      "genero": "misterio",
+      "anoLista": 1911,
+      "autores": [
+        {
+          "nome": "G. K. Chesterton",
+          "nomeWikidata": "G. K. Chesterton",
+          "wikidata": "Q183167",
+          "descricao": "English author and Christian apologist (1874–1936)",
+          "nascimento": 1874,
+          "morte": 1936,
+          "naturalidade": "Kensington",
+          "nacionalidade": [
+            "Reino Unido"
+          ],
+          "wikipedia": "G. K. Chesterton",
+          "retrato": {
+            "arquivo": "Gilbert Chesterton.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Gilbert_Chesterton.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gilbert_Chesterton.jpg/960px-Gilbert_Chesterton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Ernest Herbert Mills",
+            "credito": "one or more third parties have made copyright claims against Wikimedia Commons in relation to the work from which this is sourced or a purely mechanical reproduction thereof. This may be due to recognition of the \"sweat of the brow\" doctrine, allowing works to be eligible for protection through skill and labour, and not purely by originality as is the case in the United States (where this website is hosted). These claims may or may not be valid in all jurisdictions. As such, use of this image in the jurisdiction of the claimant or other countries may be regarded as copyright infringement. Please see Commons:When to use the PD-Art tag for more information."
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q73837",
+        "nomeWikidata": "The Innocence of Father Brown",
+        "tituloOriginal": null,
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1911,
+        "wikipediaPt": null,
+        "wikipediaEn": null,
+        "nota": 3.004
+      },
+      "gutenberg": [
+        {
+          "id": 204,
+          "titulo": "The innocence of Father Brown",
+          "idioma": "en",
+          "autores": "Chesterton, G. K. (Gilbert Keith), 1874-1936",
+          "pagina": "https://www.gutenberg.org/ebooks/204",
+          "texto": "https://www.gutenberg.org/ebooks/204.txt.utf-8"
+        },
+        {
+          "id": 223,
+          "titulo": "The wisdom of Father Brown",
+          "idioma": "en",
+          "autores": "Chesterton, G. K. (Gilbert Keith), 1874-1936",
+          "pagina": "https://www.gutenberg.org/ebooks/223",
+          "texto": "https://www.gutenberg.org/ebooks/223.txt.utf-8"
+        },
+        {
+          "id": 70175,
+          "titulo": "The secret of Father Brown",
+          "idioma": "en",
+          "autores": "Chesterton, G. K. (Gilbert Keith), 1874-1936",
+          "pagina": "https://www.gutenberg.org/ebooks/70175",
+          "texto": "https://www.gutenberg.org/ebooks/70175.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL76341W",
+        "endereco": "https://openlibrary.org/works/OL76341W",
+        "titulo": "The Innocence of Father Brown (Father Brown Mystery)",
+        "primeiraEdicao": 1583,
+        "edicoes": 859,
+        "paginasMediana": 208,
+        "assuntos": [
+          "Fiction, mystery & detective, collections & anthologies",
+          "England, fiction",
+          "Brown, father (fictitious character), fiction",
+          "Fiction, mystery & detective, traditional",
+          "Catholic church, clergy, fiction",
+          "Fiction",
+          "Father Brown (Fictitious character)",
+          "English Detective and mystery stories",
+          "England in fiction",
+          "Clergy"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "o-misterio-da-estrada-de-sintra",
+      "titulo": "O Mistério da Estrada de Sintra",
+      "genero": "misterio",
+      "anoLista": 1870,
+      "autores": [
+        {
+          "nome": "Eça de Queirós",
+          "nomeWikidata": "Eça de Queirós",
+          "wikidata": "Q316327",
+          "descricao": "escritor e diplomata português (1845–1900)",
+          "nascimento": 1845,
+          "morte": 1900,
+          "naturalidade": "Póvoa de Varzim",
+          "nacionalidade": [
+            "Reino de Portugal"
+          ],
+          "wikipedia": "Eça de Queiroz",
+          "retrato": {
+            "arquivo": "Eça de Queirós c. 1882.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:E%C3%A7a_de_Queir%C3%B3s_c._1882.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/d/d9/E%C3%A7a_de_Queir%C3%B3s_c._1882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Photographia Contemporanea In O Contemporâneo, nº 108, Lisboa [1882], p. [1]",
+            "credito": "Biblioteca Nacional de Portugal [1]"
+          }
+        },
+        {
+          "nome": "Ramalho Ortigão",
+          "nomeWikidata": "Ramalho Ortigão",
+          "wikidata": "Q2096754",
+          "descricao": "escritor português (1836-1915)",
+          "nascimento": 1836,
+          "morte": 1915,
+          "naturalidade": "Porto",
+          "nacionalidade": [
+            "Portugal",
+            "Reino de Portugal"
+          ],
+          "wikipedia": "Ramalho Ortigão",
+          "retrato": {
+            "arquivo": "Ramalho Ortigao 01.JPG",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Ramalho_Ortigao_01.JPG",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ramalho_Ortigao_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author",
+            "credito": "[1]"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q10339438",
+        "nomeWikidata": "O Mistério da Estrada de Sintra",
+        "tituloOriginal": "O Mistério da Estrada de Sintra",
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Portugal"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1870,
+        "wikipediaPt": "O Mistério da Estrada de Sintra",
+        "wikipediaEn": "The Mystery of the Sintra Road",
+        "nota": 3.004
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL846519W",
+        "endereco": "https://openlibrary.org/works/OL846519W",
+        "titulo": "O mistério da estrada de Sintra",
+        "primeiraEdicao": 1913,
+        "edicoes": 20,
+        "paginasMediana": 298,
+        "assuntos": [
+          "Fiction, mystery & detective, general",
+          "Fiction, crime"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "orgulho-e-preconceito",
+      "titulo": "Orgulho e Preconceito",
+      "genero": "romance",
+      "anoLista": 1813,
+      "autores": [
+        {
+          "nome": "Jane Austen",
+          "nomeWikidata": "Q36322",
+          "wikidata": "Q36322",
+          "descricao": "romancista britânica (1775–1817)",
+          "nascimento": 1775,
+          "morte": 1817,
+          "naturalidade": "Steventon",
+          "nacionalidade": [
+            "Reino Unido da Grã-Bretanha e Irlanda"
+          ],
+          "wikipedia": "Jane Austen",
+          "retrato": {
+            "arquivo": "CassandraAusten-JaneAusten(c.1810) hires.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/960px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Cassandra Austen",
+            "credito": "one or more third parties have made copyright claims against Wikimedia Commons in relation to the work from which this is sourced or a purely mechanical reproduction thereof. This may be due to recognition of the \"sweat of the brow\" doctrine, allowing works to be eligible for protection through skill and labour, and not purely by originality as is the case in the United States (where this website is hosted). These claims may or may not be valid in all jurisdictions. As such, use of this image in the jurisdiction of the claimant or other countries may be regarded as copyright infringement. Please see Commons:When to use the PD-Art tag for more information."
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q170583",
+        "nomeWikidata": "Orgulho e Preconceito",
+        "tituloOriginal": "Pride and Prejudice",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Reino da Grã-Bretanha",
+          "Reino Unido da Grã-Bretanha e Irlanda",
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "Romance de costumes",
+          "satirical fiction",
+          "psychological fiction",
+          "romance de ficção"
+        ],
+        "ano": 1813,
+        "wikipediaPt": "Orgulho e Preconceito",
+        "wikipediaEn": "Pride and Prejudice",
+        "nota": 3.08
+      },
+      "gutenberg": [
+        {
+          "id": 1342,
+          "titulo": "Pride and Prejudice",
+          "idioma": "en",
+          "autores": "Austen, Jane, 1775-1817",
+          "pagina": "https://www.gutenberg.org/ebooks/1342",
+          "texto": "https://www.gutenberg.org/ebooks/1342.txt.utf-8"
+        },
+        {
+          "id": 42671,
+          "titulo": "Pride and Prejudice",
+          "idioma": "en",
+          "autores": "Austen, Jane, 1775-1817; Chapman, R. W. (Robert William), 1881-1960 [Editor]",
+          "pagina": "https://www.gutenberg.org/ebooks/42671",
+          "texto": "https://www.gutenberg.org/ebooks/42671.txt.utf-8"
+        },
+        {
+          "id": 37431,
+          "titulo": "Pride and Prejudice, a play founded on Jane Austen's novel",
+          "idioma": "en",
+          "autores": "MacKaye, Steele, Mrs., 1845-1924; Austen, Jane, 1775-1817",
+          "pagina": "https://www.gutenberg.org/ebooks/37431",
+          "texto": "https://www.gutenberg.org/ebooks/37431.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL66554W",
+        "endereco": "https://openlibrary.org/works/OL66554W",
+        "titulo": "Pride and Prejudice",
+        "primeiraEdicao": 1813,
+        "edicoes": 4051,
+        "paginasMediana": 351,
+        "assuntos": [
+          "Fiction, Romance, Historical, Regency",
+          "British and Irish fiction (fictional works by one author)",
+          "Brothers and sisters",
+          "Courtship",
+          "Drama",
+          "English fiction",
+          "English literature",
+          "Families",
+          "Family",
+          "Family life"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "o-morro-dos-ventos-uivantes",
+      "titulo": "O Morro dos Ventos Uivantes",
+      "genero": "romance",
+      "anoLista": 1847,
+      "autores": [
+        {
+          "nome": "Emily Brontë",
+          "nomeWikidata": "Emily Brontë",
+          "wikidata": "Q80137",
+          "descricao": "Escritora e poetisa inglesa (1818–1848)",
+          "nascimento": 1818,
+          "morte": 1848,
+          "naturalidade": "Thornton, West Yorkshire",
+          "nacionalidade": [
+            "Reino Unido da Grã-Bretanha e Irlanda"
+          ],
+          "wikipedia": "Emily Brontë",
+          "retrato": {
+            "arquivo": "Emily Brontë by Patrick Branwell Brontë restored.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Branwell Brontë",
+            "credito": "one or more third parties have made copyright claims against Wikimedia Commons in relation to the work from which this is sourced or a purely mechanical reproduction thereof. This may be due to recognition of the \"sweat of the brow\" doctrine, allowing works to be eligible for protection through skill and labour, and not purely by originality as is the case in the United States (where this website is hosted). These claims may or may not be valid in all jurisdictions. As such, use of this image in the jurisdiction of the claimant or other countries may be regarded as copyright infringement. Please see Commons:When to use the PD-Art tag for more information."
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q202975",
+        "nomeWikidata": "Wuthering Heights",
+        "tituloOriginal": "Wuthering Heights",
+        "idiomaOriginal": [
+          "inglês britânico"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido da Grã-Bretanha e Irlanda"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "ficção gótica",
+          "Literatura vitoriana",
+          "romance de ficção",
+          "cautionary tale"
+        ],
+        "ano": 1847,
+        "wikipediaPt": "Wuthering Heights",
+        "wikipediaEn": "Wuthering Heights",
+        "nota": 3.08
+      },
+      "gutenberg": [
+        {
+          "id": 768,
+          "titulo": "Wuthering Heights",
+          "idioma": "en",
+          "autores": "Brontë, Emily, 1818-1848",
+          "pagina": "https://www.gutenberg.org/ebooks/768",
+          "texto": "https://www.gutenberg.org/ebooks/768.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL21177W",
+        "endereco": "https://openlibrary.org/works/OL21177W",
+        "titulo": "Wuthering Heights",
+        "primeiraEdicao": 1846,
+        "edicoes": 2890,
+        "paginasMediana": 318,
+        "assuntos": [
+          "form:novel",
+          "genre:tragedy",
+          "genre:gothic",
+          "British and irish fiction (fictional works by one author)",
+          "Children's fiction",
+          "Classic fiction",
+          "Classic Literature",
+          "Country homes",
+          "Country life",
+          "Cousins"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "jane-eyre",
+      "titulo": "Jane Eyre",
+      "genero": "romance",
+      "anoLista": 1847,
+      "autores": [
+        {
+          "nome": "Charlotte Brontë",
+          "nomeWikidata": "Charlotte Brontë",
+          "wikidata": "Q127332",
+          "descricao": "escritora e poetisa inglesa (1816-1855)",
+          "nascimento": 1816,
+          "morte": 1855,
+          "naturalidade": "Thornton, West Yorkshire",
+          "nacionalidade": [
+            "Reino Unido da Grã-Bretanha e Irlanda"
+          ],
+          "wikipedia": "Charlotte Brontë",
+          "retrato": {
+            "arquivo": "CBRichmond.png",
+            "pagina": "https://commons.wikimedia.org/wiki/File:CBRichmond.png",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CBRichmond.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "George Richmond",
+            "credito": "one or more third parties have made copyright claims against Wikimedia Commons in relation to the work from which this is sourced or a purely mechanical reproduction thereof. This may be due to recognition of the \"sweat of the brow\" doctrine, allowing works to be eligible for protection through skill and labour, and not purely by originality as is the case in the United States (where this website is hosted). These claims may or may not be valid in all jurisdictions. As such, use of this image in the jurisdiction of the claimant or other countries may be regarded as copyright infringement. Please see Commons:When to use the PD-Art tag for more information."
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q182961",
+        "nomeWikidata": "Jane Eyre",
+        "tituloOriginal": "Jane Eyre",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido da Grã-Bretanha e Irlanda"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "education novel",
+          "romance autobiográfico",
+          "ficção gótica",
+          "romance",
+          "Bildungsroman"
+        ],
+        "ano": 1847,
+        "wikipediaPt": "Jane Eyre",
+        "wikipediaEn": "Jane Eyre",
+        "nota": 3.07
+      },
+      "gutenberg": [
+        {
+          "id": 1260,
+          "titulo": "Jane Eyre: An Autobiography",
+          "idioma": "en",
+          "autores": "Brontë, Charlotte, 1816-1855; Townsend, F. H. (Frederick Henry), 1868-1920 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/1260",
+          "texto": "https://www.gutenberg.org/ebooks/1260.txt.utf-8"
+        },
+        {
+          "id": 16235,
+          "titulo": "Jane Eyre; ou Les mémoires d'une institutrice",
+          "idioma": "fr",
+          "autores": "Brontë, Charlotte, 1816-1855; Souvestre, Lesbazeilles [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/16235",
+          "texto": "https://www.gutenberg.org/ebooks/16235.txt.utf-8"
+        },
+        {
+          "id": 79159,
+          "titulo": "Jane Eyre",
+          "idioma": "en",
+          "autores": "Brougham, John, 1810-1880; Brontë, Charlotte, 1816-1855",
+          "pagina": "https://www.gutenberg.org/ebooks/79159",
+          "texto": "https://www.gutenberg.org/ebooks/79159.txt.utf-8"
+        },
+        {
+          "id": 47275,
+          "titulo": "Kotiopettajattaren romaani (Jane Eyre)",
+          "idioma": "fi",
+          "autores": "Brontë, Charlotte, 1816-1855; Tuulio, Tyyni, 1892-1991 [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/47275",
+          "texto": "https://www.gutenberg.org/ebooks/47275.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL1095427W",
+        "endereco": "https://openlibrary.org/works/OL1095427W",
+        "titulo": "Jane Eyre",
+        "primeiraEdicao": 1847,
+        "edicoes": 1171,
+        "paginasMediana": 482,
+        "assuntos": [
+          "Fiction",
+          "Romance",
+          "Historical\"",
+          "Man-woman relationships, fiction",
+          "Charity schools, fiction",
+          "Married people, fiction",
+          "Married men",
+          "fiction\"",
+          "Country homes, fiction",
+          "Fathers and daughters, fiction"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "senhora",
+      "titulo": "Senhora",
+      "genero": "romance",
+      "anoLista": 1875,
+      "autores": [
+        {
+          "nome": "José de Alencar",
+          "nomeWikidata": "José de Alencar",
+          "wikidata": "Q455703",
+          "descricao": "escritor e romancista brasileiro",
+          "nascimento": 1829,
+          "morte": 1877,
+          "naturalidade": "Fortaleza",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "José de Alencar",
+          "retrato": {
+            "arquivo": "Jose de Alencar.png",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Jose_de_Alencar.png",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jose_de_Alencar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Alberto Henschel",
+            "credito": "This file was derived from: Jose de Alencar.jpg:"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q10370041",
+        "nomeWikidata": "Senhora",
+        "tituloOriginal": null,
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Brasil"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1875,
+        "wikipediaPt": "Senhora (romance)",
+        "wikipediaEn": "Senhora (novel)",
+        "nota": 3.003
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL1525628W",
+        "endereco": "https://openlibrary.org/works/OL1525628W",
+        "titulo": "Senhora",
+        "primeiraEdicao": 1900,
+        "edicoes": 31,
+        "paginasMediana": 267,
+        "assuntos": [
+          "Fiction",
+          "Women",
+          "Modern fiction",
+          "Brazilian Novel And Short Story",
+          "Literature - Classics / Criticism",
+          "European - Spanish & Portuguese",
+          "Literary",
+          "Brazil",
+          "Brazil, fiction",
+          "Fiction, general"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "a-moreninha",
+      "titulo": "A Moreninha",
+      "genero": "romance",
+      "anoLista": 1844,
+      "autores": [
+        {
+          "nome": "Joaquim Manuel de Macedo",
+          "nomeWikidata": "Joaquim Manuel de Macedo",
+          "wikidata": "Q727148",
+          "descricao": "escritor brasileiro (1820-1882)",
+          "nascimento": 1820,
+          "morte": 1882,
+          "naturalidade": "Itaboraí",
+          "nacionalidade": [
+            "Império do Brasil",
+            "Brasil"
+          ],
+          "wikipedia": "Joaquim Manuel de Macedo",
+          "retrato": {
+            "arquivo": "Joaquim Manuel de Macedo 1866b.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Joaquim_Manuel_de_Macedo_1866b.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/d/de/Joaquim_Manuel_de_Macedo_1866b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Joaquim_manuel_de_macedo_1866.jpg: Unknown derivative work: Materialscientist (talk)",
+            "credito": "Joaquim_manuel_de_macedo_1866.jpg"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q4658367",
+        "nomeWikidata": "A Moreninha",
+        "tituloOriginal": "A Moreninha",
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Brasil"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1844,
+        "wikipediaPt": "A Moreninha",
+        "wikipediaEn": "A Moreninha (novel)",
+        "nota": 3.004
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL1270267W",
+        "endereco": "https://openlibrary.org/works/OL1270267W",
+        "titulo": "A moreninha",
+        "primeiraEdicao": 1912,
+        "edicoes": 15,
+        "paginasMediana": 205,
+        "assuntos": [
+          "Portuguese language",
+          "Readers for new literates"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "amor-de-perdicao",
+      "titulo": "Amor de Perdição",
+      "genero": "romance",
+      "anoLista": 1862,
+      "autores": [
+        {
+          "nome": "Camilo Castelo Branco",
+          "nomeWikidata": "Camilo Castelo Branco",
+          "wikidata": "Q365423",
+          "descricao": "escritor português (1825–1890)",
+          "nascimento": 1825,
+          "morte": 1890,
+          "naturalidade": "Lisboa",
+          "nacionalidade": [
+            "Reino de Portugal"
+          ],
+          "wikipedia": "Camilo Castelo Branco",
+          "retrato": {
+            "arquivo": "Camilo Castelo Branco.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Camilo_Castelo_Branco.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Camilo_Castelo_Branco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Francisco Pastor Muntó / Ernesto Ferreira Condeixa",
+            "credito": "Revista Illustrada, Lisboa, 1 (5) 15 Jun. 1890, p. [49] BN J. 982 M."
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q3614519",
+        "nomeWikidata": "Amor de Perdição",
+        "tituloOriginal": "Amor de Perdição",
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Portugal"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1862,
+        "wikipediaPt": "Amor de Perdição",
+        "wikipediaEn": "Doomed Love (novel)",
+        "nota": 3.004
+      },
+      "gutenberg": [
+        {
+          "id": 16425,
+          "titulo": "Amor de Perdição: Memorias d'uma familia",
+          "idioma": "pt",
+          "autores": "Castelo Branco, Camilo, 1825-1890",
+          "pagina": "https://www.gutenberg.org/ebooks/16425",
+          "texto": "https://www.gutenberg.org/ebooks/16425.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL1246412W",
+        "endereco": "https://openlibrary.org/works/OL1246412W",
+        "titulo": "Amor de Perdição",
+        "primeiraEdicao": 1800,
+        "edicoes": 119,
+        "paginasMediana": 228,
+        "assuntos": [
+          "amor proibido",
+          "tragédia",
+          "prisão",
+          "assassinato",
+          "morte",
+          "forbiden love",
+          "prision",
+          "murderer",
+          "Families",
+          "Fiction"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": []
+    },
+    {
+      "id": "a-idade-da-inocencia",
+      "titulo": "A Idade da Inocência",
+      "genero": "romance",
+      "anoLista": 1920,
+      "autores": [
+        {
+          "nome": "Edith Wharton",
+          "nomeWikidata": "Edith Wharton",
+          "wikidata": "Q276032",
+          "descricao": "American writer and designer (1862–1937)",
+          "nascimento": 1862,
+          "morte": 1937,
+          "naturalidade": "Nova Iorque",
+          "nacionalidade": [
+            "Estados Unidos"
+          ],
+          "wikipedia": "Edith Wharton",
+          "retrato": {
+            "arquivo": "Edith Newbold Jones Wharton (cropped 03).jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Edith_Newbold_Jones_Wharton_(cropped_03).jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Edith_Newbold_Jones_Wharton_%28cropped_03%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "E. F. Cooper, Newport, Rhode Island",
+            "credito": "Beinecke Rare Book &amp; Manuscript Library, Yale University [1]"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q1045464",
+        "nomeWikidata": "The Age of Innocence",
+        "tituloOriginal": "The Age of Innocence",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Estados Unidos"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "romance",
+          "Romance de costumes"
+        ],
+        "ano": 1920,
+        "wikipediaPt": "The Age of Innocence",
+        "wikipediaEn": "The Age of Innocence",
+        "nota": 3.023
+      },
+      "gutenberg": [
+        {
+          "id": 541,
+          "titulo": "The Age of Innocence",
+          "idioma": "en",
+          "autores": "Wharton, Edith, 1862-1937",
+          "pagina": "https://www.gutenberg.org/ebooks/541",
+          "texto": "https://www.gutenberg.org/ebooks/541.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL98491W",
+        "endereco": "https://openlibrary.org/works/OL98491W",
+        "titulo": "The Age of Innocence",
+        "primeiraEdicao": 1920,
+        "edicoes": 301,
+        "paginasMediana": 348,
+        "assuntos": [
+          "Fiction",
+          "Triangles (Interpersonal relations)",
+          "Upper class",
+          "Married people",
+          "Separated people",
+          "Social life and customs",
+          "Marriage",
+          "Separated women",
+          "Upper classes",
+          "Social norms"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "mensagem",
+      "titulo": "Mensagem",
+      "genero": "poesia",
+      "anoLista": 1934,
+      "autores": [
+        {
+          "nome": "Fernando Pessoa",
+          "nomeWikidata": "Fernando Pessoa",
+          "wikidata": "Q173481",
+          "descricao": "poeta português (1888–1935)",
+          "nascimento": 1888,
+          "morte": 1935,
+          "naturalidade": "Lisboa",
+          "nacionalidade": [
+            "Portugal",
+            "Reino de Portugal"
+          ],
+          "wikipedia": "Fernando Pessoa",
+          "retrato": {
+            "arquivo": "216 2310-Fernando-Pessoa.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:216_2310-Fernando-Pessoa.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/4/42/216_2310-Fernando-Pessoa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "S.A. e Maria José de Lencastre",
+            "credito": "Fernando Pessoa - Uma Fotobiografia © Livros Quetzal, S.A. e Maria José de Lencastre"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q428842",
+        "nomeWikidata": "Mensagem",
+        "tituloOriginal": null,
+        "idiomaOriginal": [
+          "português europeu"
+        ],
+        "paisDeOrigem": [
+          "Portugal"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1934,
+        "wikipediaPt": "Mensagem (livro)",
+        "wikipediaEn": "Mensagem",
+        "nota": 3.01
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL847128W",
+        "endereco": "https://openlibrary.org/works/OL847128W",
+        "titulo": "Mensagem",
+        "primeiraEdicao": 1934,
+        "edicoes": 42,
+        "paginasMediana": 133,
+        "assuntos": [
+          "Poetry",
+          "Portuguese literature",
+          "Literatura portuguesa",
+          "Poesia portuguesa"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "eu",
+      "titulo": "Eu",
+      "genero": "poesia",
+      "anoLista": 1912,
+      "autores": [
+        {
+          "nome": "Augusto dos Anjos",
+          "nomeWikidata": "Augusto dos Anjos",
+          "wikidata": "Q769887",
+          "descricao": "poeta e professor brasileiro",
+          "nascimento": 1884,
+          "morte": 1914,
+          "naturalidade": "Sapé",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "Augusto dos Anjos",
+          "retrato": {
+            "arquivo": "Augusto Anjos.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Augusto_Anjos.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Augusto_Anjos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author",
+            "credito": "This image has been extracted from another file"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q10277873",
+        "nomeWikidata": "Eu",
+        "tituloOriginal": null,
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "poesia"
+        ],
+        "ano": null,
+        "wikipediaPt": "Eu (Augusto dos Anjos)",
+        "wikipediaEn": null,
+        "nota": 3.002
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL5534002W",
+        "endereco": "https://openlibrary.org/works/OL5534002W",
+        "titulo": "Eu & outras poesias",
+        "primeiraEdicao": 1971,
+        "edicoes": 4,
+        "paginasMediana": 251,
+        "assuntos": []
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "os-lusiadas",
+      "titulo": "Os Lusíadas",
+      "genero": "poesia",
+      "anoLista": 1572,
+      "autores": [
+        {
+          "nome": "Luís de Camões",
+          "nomeWikidata": "Q590",
+          "wikidata": "Q590",
+          "descricao": "poeta português (1524-1580)",
+          "nascimento": 1524,
+          "morte": 1580,
+          "naturalidade": "Lisboa",
+          "nacionalidade": [
+            "Reino de Portugal"
+          ],
+          "wikipedia": "Luís de Camões",
+          "retrato": {
+            "arquivo": "Camões, por Fernão Gomes.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Cam%C3%B5es,_por_Fern%C3%A3o_Gomes.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Cam%C3%B5es%2C_por_Fern%C3%A3o_Gomes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Fernão Gomes",
+            "credito": "Unknown sourceUnknown source"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q781898",
+        "nomeWikidata": "Os Lusíadas",
+        "tituloOriginal": "Os Lusíadas",
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Reino de Portugal"
+        ],
+        "tipo": [
+          "epopeia nacional",
+          "livro impresso"
+        ],
+        "generosWikidata": [
+          "epopeia"
+        ],
+        "ano": 1572,
+        "wikipediaPt": "Os Lusíadas",
+        "wikipediaEn": "Os Lusíadas",
+        "nota": 3.042
+      },
+      "gutenberg": [
+        {
+          "id": 3333,
+          "titulo": "Os Lusíadas",
+          "idioma": "pt",
+          "autores": "Camões, Luís de, 1524?-1580",
+          "pagina": "https://www.gutenberg.org/ebooks/3333",
+          "texto": "https://www.gutenberg.org/ebooks/3333.txt.utf-8"
+        },
+        {
+          "id": 27236,
+          "titulo": "Os Lusíadas",
+          "idioma": "pt",
+          "autores": "Camões, Luís de, 1524?-1580",
+          "pagina": "https://www.gutenberg.org/ebooks/27236",
+          "texto": "https://www.gutenberg.org/ebooks/27236.txt.utf-8"
+        },
+        {
+          "id": 77660,
+          "titulo": "Os Lusiadas (The Lusiads), vol. 1 of 2",
+          "idioma": "en",
+          "autores": "Camões, Luís de, 1524?-1580; Burton, Isabel, Lady, 1831-1896 [Editor]; Burton, Richard Francis, Sir, 1821-1890 [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/77660",
+          "texto": "https://www.gutenberg.org/ebooks/77660.txt.utf-8"
+        },
+        {
+          "id": 77661,
+          "titulo": "Os Lusiadas (The Lusiads), vol. 2 of 2",
+          "idioma": "en",
+          "autores": "Camões, Luís de, 1524?-1580; Burton, Isabel, Lady, 1831-1896 [Editor]; Burton, Richard Francis, Sir, 1821-1890 [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/77661",
+          "texto": "https://www.gutenberg.org/ebooks/77661.txt.utf-8"
+        },
+        {
+          "id": 64775,
+          "titulo": "Los Lusíadas: Poema épico en diez cantos",
+          "idioma": "es",
+          "autores": "Camões, Luís de, 1524?-1580; Gómez de Tapia, Luis, 16th century [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/64775",
+          "texto": "https://www.gutenberg.org/ebooks/64775.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL848771W",
+        "endereco": "https://openlibrary.org/works/OL848771W",
+        "titulo": "Os Lusíadas",
+        "primeiraEdicao": 1572,
+        "edicoes": 369,
+        "paginasMediana": 383,
+        "assuntos": [
+          "Poetry",
+          "History",
+          "Discovery and exploration",
+          "Description and travel",
+          "Explorers",
+          "Early works to 1800",
+          "Portuguese Explorers",
+          "Colonies",
+          "Translations into English",
+          "Spanish poetry"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": []
+    },
+    {
+      "id": "charneca-em-flor",
+      "titulo": "Charneca em Flor",
+      "genero": "poesia",
+      "anoLista": 1931,
+      "autores": [
+        {
+          "nome": "Florbela Espanca",
+          "nomeWikidata": "Florbela Espanca",
+          "wikidata": "Q467179",
+          "descricao": "poetisa portuguesa (1894-1930)",
+          "nascimento": 1894,
+          "morte": 1930,
+          "naturalidade": "Vila Viçosa",
+          "nacionalidade": [
+            "Portugal"
+          ],
+          "wikipedia": "Florbela Espanca",
+          "retrato": {
+            "arquivo": "Espanca Florbela.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Espanca_Florbela.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Espanca_Florbela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Unknown authorUnknown author",
+            "credito": "http://kayenen.blogspot.com/"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q18243481",
+        "nomeWikidata": "Charneca em Flor",
+        "tituloOriginal": null,
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Portugal"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": null,
+        "wikipediaPt": "Charneca em Flor",
+        "wikipediaEn": null,
+        "nota": 3.002
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL29573269W",
+        "endereco": "https://openlibrary.org/works/OL29573269W",
+        "titulo": "Charneca em Flor",
+        "primeiraEdicao": 1931,
+        "edicoes": 6,
+        "paginasMediana": 143,
+        "assuntos": []
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "broqueis",
+      "titulo": "Broquéis",
+      "genero": "poesia",
+      "anoLista": 1893,
+      "autores": [
+        {
+          "nome": "Cruz e Sousa",
+          "nomeWikidata": "Cruz e Sousa",
+          "wikidata": "Q2609059",
+          "descricao": "poeta brasileiro",
+          "nascimento": 1861,
+          "morte": 1898,
+          "naturalidade": "Florianópolis",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "Cruz e Sousa",
+          "retrato": {
+            "arquivo": "Cruz e Sousa.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Cruz_e_Sousa.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/3/35/Cruz_e_Sousa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Mauricio Jobim (his friend).",
+            "credito": "http://www.vidaslusofonas.pt/cruz_e_sousa.htm"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q9667247",
+        "nomeWikidata": "Broquéis",
+        "tituloOriginal": "Broquéis",
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Brasil"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "poesia"
+        ],
+        "ano": 1893,
+        "wikipediaPt": "Broquéis",
+        "wikipediaEn": null,
+        "nota": 3.003
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL1755739W",
+        "endereco": "https://openlibrary.org/works/OL1755739W",
+        "titulo": "Broquéis",
+        "primeiraEdicao": 1994,
+        "edicoes": 1,
+        "paginasMediana": 124,
+        "assuntos": []
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "espumas-flutuantes",
+      "titulo": "Espumas Flutuantes",
+      "genero": "poesia",
+      "anoLista": 1870,
+      "autores": [
+        {
+          "nome": "Castro Alves",
+          "nomeWikidata": "Castro Alves",
+          "wikidata": "Q2480182",
+          "descricao": "poeta brasileiro",
+          "nascimento": 1847,
+          "morte": 1871,
+          "naturalidade": "Muritiba",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "Castro Alves",
+          "retrato": {
+            "arquivo": "Alberto Henschel - Castro Alves.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Alberto_Henschel_-_Castro_Alves.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/3/38/Alberto_Henschel_-_Castro_Alves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Alberto Henschel",
+            "credito": "Coleção G. Ermakoff in ERMAKOFF, George. O negro na fotografia brasileira do Século XIX. Rio de Janeiro: George Ermakoff Casa Editorial, 2004. p. 39. ISBN 85-98815-01-2"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q5399193",
+        "nomeWikidata": "Espumas Flutuantes",
+        "tituloOriginal": null,
+        "idiomaOriginal": [
+          "português"
+        ],
+        "paisDeOrigem": [],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "poesia"
+        ],
+        "ano": 1870,
+        "wikipediaPt": "Espumas Flutuantes",
+        "wikipediaEn": "Espumas Flutuantes",
+        "nota": 3.003
+      },
+      "gutenberg": [],
+      "openLibrary": {
+        "chave": "/works/OL1007367W",
+        "endereco": "https://openlibrary.org/works/OL1007367W",
+        "titulo": "Espumas flutuantes",
+        "primeiraEdicao": 1947,
+        "edicoes": 4,
+        "paginasMediana": 221,
+        "assuntos": []
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg",
+        "sem texto no Gutenberg"
+      ]
+    },
+    {
+      "id": "as-flores-do-mal",
+      "titulo": "As Flores do Mal",
+      "genero": "poesia",
+      "anoLista": 1857,
+      "autores": [
+        {
+          "nome": "Charles Baudelaire",
+          "nomeWikidata": "Charles Baudelaire",
+          "wikidata": "Q501",
+          "descricao": "poeta francês",
+          "nascimento": 1821,
+          "morte": 1867,
+          "naturalidade": "former 11th arrondissement of Paris",
+          "nacionalidade": [
+            "França"
+          ],
+          "wikipedia": "Charles Baudelaire",
+          "retrato": {
+            "arquivo": "Baudelaire crop.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Baudelaire_crop.jpg",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/5/52/Baudelaire_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Notwist",
+            "credito": "original photo by Étienne Carjat, ca. 1863. Otherwise Own work"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q216578",
+        "nomeWikidata": "As flores do Mal",
+        "tituloOriginal": "Les Fleurs du mal",
+        "idiomaOriginal": [
+          "francês"
+        ],
+        "paisDeOrigem": [
+          "França"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "poesia",
+          "poesia narrativa"
+        ],
+        "ano": 1857,
+        "wikipediaPt": "As Flores do Mal",
+        "wikipediaEn": "Les Fleurs du mal",
+        "nota": 3.052
+      },
+      "gutenberg": [
+        {
+          "id": 6099,
+          "titulo": "Les Fleurs du Mal",
+          "idioma": "fr",
+          "autores": "Baudelaire, Charles, 1821-1867",
+          "pagina": "https://www.gutenberg.org/ebooks/6099",
+          "texto": "https://www.gutenberg.org/ebooks/6099.txt.utf-8"
+        },
+        {
+          "id": 36098,
+          "titulo": "The Flowers of Evil",
+          "idioma": "en",
+          "autores": "Baudelaire, Charles, 1821-1867; Scott, Cyril, 1879-1970 [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/36098",
+          "texto": "https://www.gutenberg.org/ebooks/36098.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL1158921W",
+        "endereco": "https://openlibrary.org/works/OL1158921W",
+        "titulo": "Les fleurs du mal",
+        "primeiraEdicao": 1855,
+        "edicoes": 368,
+        "paginasMediana": 282,
+        "assuntos": [
+          "Traducciones al español",
+          "Translations into Spanish",
+          "Translations into English",
+          "French Poets",
+          "Biography",
+          "Psychoanalysis",
+          "French language books",
+          "French poetry",
+          "Literatura francesa",
+          "Criticism and interpretation"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "vinte-mil-leguas-submarinas",
+      "titulo": "Vinte Mil Léguas Submarinas",
+      "genero": "aventura",
+      "anoLista": 1870,
+      "autores": [
+        {
+          "nome": "Júlio Verne",
+          "nomeWikidata": "Júlio Verne",
+          "wikidata": "Q33977",
+          "descricao": "escritor francês",
+          "nascimento": 1828,
+          "morte": 1905,
+          "naturalidade": "Nantes",
+          "nacionalidade": [
+            "França"
+          ],
+          "wikipedia": "Júlio Verne",
+          "retrato": {
+            "arquivo": "Félix Nadar 1820-1910 portraits Jules Verne.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_Jules_Verne.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/F%C3%A9lix_Nadar_1820-1910_portraits_Jules_Verne.jpg/960px-F%C3%A9lix_Nadar_1820-1910_portraits_Jules_Verne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Nadar",
+            "credito": "Self-scanned"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q183565",
+        "nomeWikidata": "Vinte Mil Léguas Submarinas",
+        "tituloOriginal": "Vingt Mille Lieues sous les mers",
+        "idiomaOriginal": [
+          "francês"
+        ],
+        "paisDeOrigem": [
+          "França"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "ficção científica",
+          "ficção náutica",
+          "scientific romance",
+          "literatura de viagem",
+          "ficção de aventura",
+          "merveilleux scientifique"
+        ],
+        "ano": 1869,
+        "wikipediaPt": "Vinte Mil Léguas Submarinas",
+        "wikipediaEn": "Twenty Thousand Leagues Under the Seas",
+        "nota": 3.077
+      },
+      "gutenberg": [
+        {
+          "id": 2488,
+          "titulo": "Twenty Thousand Leagues Under the Seas: An Underwater Tour of the World",
+          "idioma": "en",
+          "autores": "Verne, Jules, 1828-1905; Walter, Frederick Paul, 1943-2024 [Translator]; Winter, Milo, 1888-1956 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/2488",
+          "texto": "https://www.gutenberg.org/ebooks/2488.txt.utf-8"
+        },
+        {
+          "id": 54873,
+          "titulo": "Vingt mille lieues sous les mers",
+          "idioma": "fr",
+          "autores": "Verne, Jules, 1828-1905; Neuville, Alphonse Marie de, 1835-1885 [Illustrator]; Riou, Edouard, 1833-1900 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/54873",
+          "texto": "https://www.gutenberg.org/ebooks/54873.txt.utf-8"
+        },
+        {
+          "id": 5095,
+          "titulo": "Vingt Mille Lieues Sous Les Mers — Part 1",
+          "idioma": "fr",
+          "autores": "Verne, Jules, 1828-1905",
+          "pagina": "https://www.gutenberg.org/ebooks/5095",
+          "texto": "https://www.gutenberg.org/ebooks/5095.txt.utf-8"
+        },
+        {
+          "id": 5096,
+          "titulo": "Vingt Mille Lieues Sous Les Mers — Part 2",
+          "idioma": "fr",
+          "autores": "Verne, Jules, 1828-1905",
+          "pagina": "https://www.gutenberg.org/ebooks/5096",
+          "texto": "https://www.gutenberg.org/ebooks/5096.txt.utf-8"
+        },
+        {
+          "id": 5097,
+          "titulo": "Vingt mille Lieues Sous Les Mers — Complete",
+          "idioma": "fr",
+          "autores": "Verne, Jules, 1828-1905",
+          "pagina": "https://www.gutenberg.org/ebooks/5097",
+          "texto": "https://www.gutenberg.org/ebooks/5097.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL1099280W",
+        "endereco": "https://openlibrary.org/works/OL1099280W",
+        "titulo": "Vingt mille lieues sous les mers",
+        "primeiraEdicao": 1870,
+        "edicoes": 384,
+        "paginasMediana": 324,
+        "assuntos": [
+          "Toy and movable books",
+          "Fiction",
+          "Specimens",
+          "Underwater exploration",
+          "French language",
+          "Submarine boats",
+          "Translations from French",
+          "Submarines",
+          "Children's stories, French",
+          "Underwater exploration in fiction"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "a-ilha-do-tesouro",
+      "titulo": "A Ilha do Tesouro",
+      "genero": "aventura",
+      "anoLista": 1883,
+      "autores": [
+        {
+          "nome": "Robert Louis Stevenson",
+          "nomeWikidata": "Robert Louis Stevenson",
+          "wikidata": "Q1512",
+          "descricao": "Scottish novelist and poet (1850–1894)",
+          "nascimento": 1850,
+          "morte": 1894,
+          "naturalidade": "Edimburgo",
+          "nacionalidade": [
+            "Reino Unido da Grã-Bretanha e Irlanda",
+            "Reino Unido"
+          ],
+          "wikipedia": "Robert Louis Stevenson",
+          "retrato": {
+            "arquivo": "Robert Louis Stevenson by Henry Walter Barnett bw.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg/960px-Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Henry Walter Barnett",
+            "credito": "State Library of New South Wales"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q185118",
+        "nomeWikidata": "A Ilha do Tesouro",
+        "tituloOriginal": "Treasure Island",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "história coming-of-age",
+          "ficção náutica",
+          "ficção de aventura",
+          "ficção com piratas"
+        ],
+        "ano": 1883,
+        "wikipediaPt": "A Ilha do Tesouro",
+        "wikipediaEn": "Treasure Island",
+        "nota": 3.08
+      },
+      "gutenberg": [
+        {
+          "id": 120,
+          "titulo": "Treasure Island",
+          "idioma": "en",
+          "autores": "Stevenson, Robert Louis, 1850-1894; Rhead, Louis, 1857-1926 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/120",
+          "texto": "https://www.gutenberg.org/ebooks/120.txt.utf-8"
+        },
+        {
+          "id": 27780,
+          "titulo": "Treasure Island",
+          "idioma": "en",
+          "autores": "Stevenson, Robert Louis, 1850-1894; Winter, Milo, 1888-1956 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/27780",
+          "texto": "https://www.gutenberg.org/ebooks/27780.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL24034W",
+        "endereco": "https://openlibrary.org/works/OL24034W",
+        "titulo": "Treasure Island",
+        "primeiraEdicao": 1880,
+        "edicoes": 1997,
+        "paginasMediana": 250,
+        "assuntos": [
+          "Fiction",
+          "Treasure Island (Imaginary place)",
+          "Treasure-trove",
+          "Pirates",
+          "Treasure troves",
+          "Children's fiction",
+          "Adventure and adventurers, fiction",
+          "Pirates, fiction",
+          "Buried treasure, fiction",
+          "Voyages and travels, fiction"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "os-tres-mosqueteiros",
+      "titulo": "Os Três Mosqueteiros",
+      "genero": "aventura",
+      "anoLista": 1844,
+      "autores": [
+        {
+          "nome": "Alexandre Dumas",
+          "nomeWikidata": "Alexandre Dumas",
+          "wikidata": "Q38337",
+          "descricao": "romancista e dramaturgo francês",
+          "nascimento": 1802,
+          "morte": 1870,
+          "naturalidade": "Villers-Cotterêts",
+          "nacionalidade": [
+            "França"
+          ],
+          "wikipedia": "Alexandre Dumas",
+          "retrato": {
+            "arquivo": "Alexander Dumas père par Nadar - Google Art Project.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Alexander_Dumas_p%C3%A8re_par_Nadar_-_Google_Art_Project.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Alexander_Dumas_p%C3%A8re_par_Nadar_-_Google_Art_Project.jpg/960px-Alexander_Dumas_p%C3%A8re_par_Nadar_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Nadar",
+            "credito": "ZgHm9RK24bLVIg at Google Cultural Institute maximum zoom level"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q140527",
+        "nomeWikidata": "Os Três Mosqueteiros",
+        "tituloOriginal": "Les Trois Mousquetaires",
+        "idiomaOriginal": [
+          "francês"
+        ],
+        "paisDeOrigem": [
+          "França"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "série",
+          "ficção de aventura"
+        ],
+        "ano": 1844,
+        "wikipediaPt": "Os Três Mosqueteiros",
+        "wikipediaEn": "The Three Musketeers",
+        "nota": 3.08
+      },
+      "gutenberg": [
+        {
+          "id": 1257,
+          "titulo": "The three musketeers",
+          "idioma": "en",
+          "autores": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+          "pagina": "https://www.gutenberg.org/ebooks/1257",
+          "texto": "https://www.gutenberg.org/ebooks/1257.txt.utf-8"
+        },
+        {
+          "id": 13951,
+          "titulo": "Les trois mousquetaires",
+          "idioma": "fr",
+          "autores": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+          "pagina": "https://www.gutenberg.org/ebooks/13951",
+          "texto": "https://www.gutenberg.org/ebooks/13951.txt.utf-8"
+        },
+        {
+          "id": 56054,
+          "titulo": "Les trois mousquetaires, Volume 1 (of 2)",
+          "idioma": "fr",
+          "autores": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888; Leloir, Maurice, 1853-1940 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/56054",
+          "texto": "https://www.gutenberg.org/ebooks/56054.txt.utf-8"
+        },
+        {
+          "id": 58211,
+          "titulo": "Les trois mousquetaires, Volume 2 (of 2)",
+          "idioma": "fr",
+          "autores": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888; Leloir, Maurice, 1853-1940 [Illustrator]",
+          "pagina": "https://www.gutenberg.org/ebooks/58211",
+          "texto": "https://www.gutenberg.org/ebooks/58211.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL36861W",
+        "endereco": "https://openlibrary.org/works/OL36861W",
+        "titulo": "Les trois Mousquetaires",
+        "primeiraEdicao": 1844,
+        "edicoes": 1105,
+        "paginasMediana": 555,
+        "assuntos": [
+          "History",
+          "Fiction",
+          "Swordsmen",
+          "France in fiction",
+          "Vietnamese language books",
+          "Swordplay",
+          "Adventure and adventurers",
+          "Spanish language materials",
+          "Romans, nouvelles, etc. pour la jeunesse",
+          "Histoire"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "as-minas-de-salomao",
+      "titulo": "As Minas de Salomão",
+      "genero": "aventura",
+      "anoLista": 1885,
+      "autores": [
+        {
+          "nome": "H. Rider Haggard",
+          "nomeWikidata": "Henry Rider Haggard",
+          "wikidata": "Q237196",
+          "descricao": "escritor inglês",
+          "nascimento": 1856,
+          "morte": 1925,
+          "naturalidade": "Bradenham",
+          "nacionalidade": [
+            "Reino Unido da Grã-Bretanha e Irlanda"
+          ],
+          "wikipedia": "H. Rider Haggard",
+          "retrato": {
+            "arquivo": "Henry Rider Haggard 03.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Henry_Rider_Haggard_03.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Henry_Rider_Haggard_03.jpg/960px-Henry_Rider_Haggard_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Unknown (Bain News Service, publisher)",
+            "credito": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.06516.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing."
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q1137494",
+        "nomeWikidata": "As Minas de Salomão",
+        "tituloOriginal": "King Solomon's Mines",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Reino Unido"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "mundo perdido",
+          "ficção de aventura"
+        ],
+        "ano": 1885,
+        "wikipediaPt": "As Minas de Salomão",
+        "wikipediaEn": "King Solomon's Mines",
+        "nota": 3.04
+      },
+      "gutenberg": [
+        {
+          "id": 22015,
+          "titulo": "As Minas de Salomão",
+          "idioma": "pt",
+          "autores": "Haggard, H. Rider (Henry Rider), 1856-1925; Queirós, Eça de, 1845-1900 [Translator]",
+          "pagina": "https://www.gutenberg.org/ebooks/22015",
+          "texto": "https://www.gutenberg.org/ebooks/22015.txt.utf-8"
+        },
+        {
+          "id": 2166,
+          "titulo": "King Solomon's Mines",
+          "idioma": "en",
+          "autores": "Haggard, H. Rider (Henry Rider), 1856-1925",
+          "pagina": "https://www.gutenberg.org/ebooks/2166",
+          "texto": "https://www.gutenberg.org/ebooks/2166.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL17448W",
+        "endereco": "https://openlibrary.org/works/OL17448W",
+        "titulo": "King Solomon's Mines",
+        "primeiraEdicao": 1876,
+        "edicoes": 1105,
+        "paginasMediana": 222,
+        "assuntos": [
+          "Children's fiction",
+          "Mines and mineral resources, fiction",
+          "Adventure and adventurers, fiction",
+          "Large type books",
+          "Quatermain, allan (fictitious character), fiction",
+          "Fiction, action & adventure",
+          "Africa -- Fiction",
+          "Missing persons -- Fiction",
+          "Adventure stories",
+          "Treasure troves -- Fiction"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": []
+    },
+    {
+      "id": "o-chamado-da-floresta",
+      "titulo": "O Chamado da Floresta",
+      "genero": "aventura",
+      "anoLista": 1903,
+      "autores": [
+        {
+          "nome": "Jack London",
+          "nomeWikidata": "Jack London",
+          "wikidata": "Q45765",
+          "descricao": "Autor, jornalista e ativista social americano (1876-1916)",
+          "nascimento": 1876,
+          "morte": 1916,
+          "naturalidade": "São Francisco",
+          "nacionalidade": [
+            "Estados Unidos"
+          ],
+          "wikipedia": "Jack London",
+          "retrato": {
+            "arquivo": "Jack London young.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Jack_London_young.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Jack_London_young.jpg/960px-Jack_London_young.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "published by L C Page and Company Boston 1903",
+            "credito": "https://archive.org/details/littlepilgrimage00harkuoft (Little Pilgrimages page 235)"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q476871",
+        "nomeWikidata": "The Call of the Wild",
+        "tituloOriginal": "The Call of the Wild",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Estados Unidos"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "ficção de aventura"
+        ],
+        "ano": 1903,
+        "wikipediaPt": "The Call of the Wild",
+        "wikipediaEn": "The Call of the Wild",
+        "nota": 3.054
+      },
+      "gutenberg": [
+        {
+          "id": 215,
+          "titulo": "The call of the wild",
+          "idioma": "en",
+          "autores": "London, Jack, 1876-1916",
+          "pagina": "https://www.gutenberg.org/ebooks/215",
+          "texto": "https://www.gutenberg.org/ebooks/215.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL14942956W",
+        "endereco": "https://openlibrary.org/works/OL14942956W",
+        "titulo": "The Call of the Wild",
+        "primeiraEdicao": 1903,
+        "edicoes": 1775,
+        "paginasMediana": 144,
+        "assuntos": [
+          "Gold discoveries",
+          "Bienestar",
+          "Lobos",
+          "Descubrimiento de oro",
+          "Crítica e interpretación",
+          "American Nature stories",
+          "Cartoons and comics",
+          "Feral dogs",
+          "Robo de mascotas",
+          "Pet theft"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    },
+    {
+      "id": "o-guarani",
+      "titulo": "O Guarani",
+      "genero": "aventura",
+      "anoLista": 1857,
+      "autores": [
+        {
+          "nome": "José de Alencar",
+          "nomeWikidata": "José de Alencar",
+          "wikidata": "Q455703",
+          "descricao": "escritor e romancista brasileiro",
+          "nascimento": 1829,
+          "morte": 1877,
+          "naturalidade": "Fortaleza",
+          "nacionalidade": [
+            "Brasil"
+          ],
+          "wikipedia": "José de Alencar",
+          "retrato": {
+            "arquivo": "Jose de Alencar.png",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Jose_de_Alencar.png",
+            "imagem640": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jose_de_Alencar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "licenca": "Public domain",
+            "autoria": "Alberto Henschel",
+            "credito": "This file was derived from: Jose de Alencar.jpg:"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q2008330",
+        "nomeWikidata": "O Guarani",
+        "tituloOriginal": "O Guarani: Romance Brasileiro",
+        "idiomaOriginal": [
+          "português brasileiro",
+          "português"
+        ],
+        "paisDeOrigem": [
+          "Brasil"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [],
+        "ano": 1857,
+        "wikipediaPt": "O Guarani",
+        "wikipediaEn": "The Guarani",
+        "nota": 3.009
+      },
+      "gutenberg": [
+        {
+          "id": 67724,
+          "titulo": "O Guarany: romance brazileiro, Vol. 1 (of 2)",
+          "idioma": "pt",
+          "autores": "Alencar, José Martiniano de, 1829-1877",
+          "pagina": "https://www.gutenberg.org/ebooks/67724",
+          "texto": "https://www.gutenberg.org/ebooks/67724.txt.utf-8"
+        },
+        {
+          "id": 67725,
+          "titulo": "O Guarany: romance brazileiro, Vol. 2 (of 2)",
+          "idioma": "pt",
+          "autores": "Alencar, José Martiniano de, 1829-1877",
+          "pagina": "https://www.gutenberg.org/ebooks/67725",
+          "texto": "https://www.gutenberg.org/ebooks/67725.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL1525639W",
+        "endereco": "https://openlibrary.org/works/OL1525639W",
+        "titulo": "O guarani",
+        "primeiraEdicao": 1864,
+        "edicoes": 36,
+        "paginasMediana": 373,
+        "assuntos": [
+          "Guarani Indians",
+          "Fiction"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": []
+    },
+    {
+      "id": "moby-dick",
+      "titulo": "Moby Dick",
+      "genero": "aventura",
+      "anoLista": 1851,
+      "autores": [
+        {
+          "nome": "Herman Melville",
+          "nomeWikidata": "Herman Melville",
+          "wikidata": "Q4985",
+          "descricao": "escritor e poeta americano (1819-1891)",
+          "nascimento": 1819,
+          "morte": 1891,
+          "naturalidade": "Manhattan",
+          "nacionalidade": [
+            "Estados Unidos"
+          ],
+          "wikipedia": "Herman Melville",
+          "retrato": {
+            "arquivo": "Herman Melville by Joseph O Eaton.jpg",
+            "pagina": "https://commons.wikimedia.org/wiki/File:Herman_Melville_by_Joseph_O_Eaton.jpg",
+            "imagem640": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Herman_Melville_by_Joseph_O_Eaton.jpg/960px-Herman_Melville_by_Joseph_O_Eaton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "licenca": "Public domain",
+            "autoria": "Joseph Oriel Eaton",
+            "credito": "Houghton Library - Harvard University - Modern Books and Manuscripts"
+          }
+        }
+      ],
+      "obra": {
+        "wikidata": "Q174596",
+        "nomeWikidata": "Moby Dick",
+        "tituloOriginal": "Moby Dick",
+        "idiomaOriginal": [
+          "inglês"
+        ],
+        "paisDeOrigem": [
+          "Estados Unidos"
+        ],
+        "tipo": [
+          "obra literária"
+        ],
+        "generosWikidata": [
+          "ficção náutica",
+          "ficção de aventura"
+        ],
+        "ano": 1851,
+        "wikipediaPt": "Moby Dick",
+        "wikipediaEn": "Moby-Dick",
+        "nota": 3.08
+      },
+      "gutenberg": [
+        {
+          "id": 15,
+          "titulo": "Moby-Dick; or, The Whale",
+          "idioma": "en",
+          "autores": "Melville, Herman, 1819-1891",
+          "pagina": "https://www.gutenberg.org/ebooks/15",
+          "texto": "https://www.gutenberg.org/ebooks/15.txt.utf-8"
+        },
+        {
+          "id": 2489,
+          "titulo": "Moby Dick; Or, The Whale",
+          "idioma": "en",
+          "autores": "Melville, Herman, 1819-1891",
+          "pagina": "https://www.gutenberg.org/ebooks/2489",
+          "texto": "https://www.gutenberg.org/ebooks/2489.txt.utf-8"
+        },
+        {
+          "id": 2701,
+          "titulo": "Moby Dick; Or, The Whale",
+          "idioma": "en",
+          "autores": "Melville, Herman, 1819-1891",
+          "pagina": "https://www.gutenberg.org/ebooks/2701",
+          "texto": "https://www.gutenberg.org/ebooks/2701.txt.utf-8"
+        }
+      ],
+      "openLibrary": {
+        "chave": "/works/OL102749W",
+        "endereco": "https://openlibrary.org/works/OL102749W",
+        "titulo": "Moby Dick",
+        "primeiraEdicao": 1851,
+        "edicoes": 1142,
+        "paginasMediana": 450,
+        "assuntos": [
+          "American Sea stories",
+          "Mentally ill",
+          "Whaling",
+          "Science Fiction & Fantasy",
+          "Whales",
+          "great_books_of_the_western_world",
+          "Translations into French",
+          "Literature",
+          "Captain Ahab (Fictitious character)",
+          "American Adventure stories"
+        ]
+      },
+      "dominioPublicoBrasil": {
+        "livre": true,
+        "regra": "Lei 9.610/98, art. 41: livre em 2026 quando todos os autores morreram até 1955."
+      },
+      "revisar": [
+        "sem texto em português no Gutenberg"
+      ]
+    }
+  ]
+}

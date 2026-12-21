@@ -1,6 +1,6 @@
 # Livraria — demonstração CRIVO
 
-Livraria fictícia feita para a vitrine de demos da CRIVO: loja com acervo em mapa, página do livro com a paleta da capa, carrinho e pedido com pagamento simulado, clube de leitura, eventos e painel do livreiro. Livros, autores, leitores e pedidos são inventados. Nada é cobrado e nenhuma mensagem real é enviada.
+Livraria fictícia feita para a vitrine de demos da CRIVO: loja com acervo em mapa, página do livro com a paleta da capa, carrinho e pedido com pagamento simulado, clube de leitura, eventos e painel do livreiro. Os livros são clássicos reais em domínio público (dados e fontes em `dados/acervo/`); a livraria, os leitores e os pedidos são inventados. Nada é cobrado e nenhuma mensagem real é enviada.
 
 Escopo, pilha e decisões: `PILHA-E-FUNCIONALIDADES.md`, na pasta do projeto, fora deste repositório.
 
